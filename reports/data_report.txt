@@ -1,0 +1,221 @@
+
+====================================================================================================
+1. MATCHES PER SEASON  (expect 380 for completed seasons)
+====================================================================================================
+        rows  finished       first        last result_source         flag
+season                                                                   
+2000     380       380  2000-08-19  2001-05-19       datahub             
+2001     380       380  2001-08-18  2002-05-11       datahub             
+2002     380       380  2002-08-17  2003-05-11       datahub             
+2003     380       380  2003-08-16  2004-05-15       datahub             
+2004     380       380  2004-08-14  2005-05-15       datahub             
+2005     380       380  2005-08-13  2006-05-07       datahub             
+2006     380       380  2006-08-19  2007-05-13       datahub             
+2007     380       380  2007-08-11  2008-05-11       datahub             
+2008     380       380  2008-08-16  2009-05-24       datahub             
+2009     380       380  2009-08-15  2010-05-09       datahub             
+2010     380       380  2010-08-14  2011-05-22       datahub             
+2011     380       380  2011-08-13  2012-05-13       datahub             
+2012     380       380  2012-08-18  2013-05-19       datahub             
+2013     380       380  2013-08-17  2014-05-11       datahub             
+2014     380       380  2014-08-16  2015-05-24       datahub             
+2015     380       380  2015-08-08  2016-05-17       datahub             
+2016     380       380  2016-08-13  2017-05-21       datahub             
+2017     380       380  2017-08-11  2018-05-13       datahub             
+2018     380       380  2018-08-10  2019-05-12       datahub             
+2019     380       380  2019-08-09  2020-07-26       datahub             
+2020     380       380  2020-09-12  2021-05-23       datahub             
+2021     380       380  2021-08-13  2022-05-22       datahub             
+2022     380       380  2022-08-05  2023-05-28       datahub             
+2023     380       380  2023-08-11  2024-05-19       datahub             
+2024     380       380  2024-08-16  2025-05-25       datahub             
+2025     380       380  2025-08-15  2026-05-24       datahub             
+2026     380       155  2026-08-21  2027-05-30           fpl  in progress
+
+Seasons with finished==380: 26; total finished matches: 10035; scheduled (not played): 225
+
+====================================================================================================
+2. DUPLICATES & STRUCTURE
+====================================================================================================
+duplicate (season, home, away): 0   duplicate (date, home, away): 0   team playing itself: 0
+team-seasons without exactly 19 home + 19 away fixtures: 0
+teams per season: min 20, max 20 (2000/01 onward should be 20)
+FPL raw rows with duplicate match_id dropped: 2024-2025=0, 2025-2026=0, 2026-2027=0
+FPL matches.csv vs fixtures.csv disagreements (2025/26, 2026/27): 2025-2026=0, 2026-2027=0
+Non-PL rows dropped from FPL PL folders: 2024-2025=n/a, 2025-2026=0, 2026-2027=0
+
+====================================================================================================
+3. DATE RANGE
+====================================================================================================
+overall: 2000-08-19 -> 2027-05-30  (finished matches up to 2026-12-19)
+matches dated outside the Jul-15 .. next-Jul-31 season window: 0
+data cutoff (latest finished match): 2026-12-19
+
+====================================================================================================
+4. TEAM NAMES
+====================================================================================================
+mapping file: data/team_names.csv  (51 aliases -> 46 clubs)
+unmatched team names after mapping: none
+Unknown names in any source make loading raise UnknownTeamError (tested in tests/test_team_names.py).
+Aliases actually used (source name -> canonical): Man Utd->Man United, Spurs->Tottenham, Coventry City->Coventry, Hull City->Hull, Ipswich Town->Ipswich (FPL teams.csv)
+promoted into 2026/27: ['Coventry', 'Hull', 'Ipswich']; relegated from 2025/26: ['Burnley', 'West Ham', 'Wolves']
+
+====================================================================================================
+5. MISSING VALUES (finished matches only)
+====================================================================================================
+count of missing values per season (columns with any missing):
+season         2000  2001  2002  2003  2004  2005  2006  2007  2008  2009  2010  2011  2012  2013  2014  2015  2016  2017  2018  2019  2020  2021  2022  2023  2024  2025  2026
+ht_home_goals     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     5
+ht_away_goals     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     5
+home_shots        2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+away_shots        2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1     0     0     0     0     1
+home_sot          2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+away_sot          2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1     0     0     0     0     1
+home_fouls        0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+away_fouls        0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+home_corners      0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+away_corners      0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+home_yellow       0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+away_yellow       0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+home_red          0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+away_red          0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+referee           0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     5
+
+% missing overall:
+ht_home_goals    0.05
+ht_away_goals    0.05
+home_shots       0.03
+away_shots       0.04
+home_sot         0.03
+away_sot         0.04
+home_fouls       0.01
+away_fouls       0.01
+home_corners     0.01
+away_corners     0.01
+home_yellow      0.01
+away_yellow      0.01
+home_red         0.01
+away_red         0.01
+referee          0.05
+
+result letter inconsistent with goals: 0
+half-time goals exceeding full-time goals: 0
+negative values in numeric core columns: 0
+impossible rows (shots < shots on target) found in source and blanked: ['2000 Coventry-Tottenham (home)', '2000 Bradford-Charlton (home)', '2000 Coventry-Tottenham (away)', '2000 Bradford-Charlton (away)', '2021 Newcastle-West Ham (away)']
+
+Log notes from loading:
+  - football-data 0304: 45 rows had more fields than the header; extra trailing fields dropped (core columns unaffected)
+  - football-data 0405: 45 rows had more fields than the header; extra trailing fields dropped (core columns unaffected)
+
+====================================================================================================
+6. 2026/27: WHERE RESULTS AND STATS COME FROM
+====================================================================================================
+FPL finished matches: 155; football-data.co.uk finished matches: 150; DataHub: not available for 2026/27 (ends 2025/26)
+UNVERIFIED results (FPL only, football-data not yet published): 5
+      date        home      away  home_goals  away_goals
+2026-12-19 Bournemouth  Coventry         1.0         1.0
+2026-12-19   Brentford Newcastle         1.0         4.0
+2026-12-19       Leeds    Fulham         3.0         0.0
+2026-12-19   Liverpool Tottenham         2.0         1.0
+2026-12-19    Man City      Hull         2.0         1.0
+  Caution: FPL scores were wrong for 6 of 760 matches elsewhere, so these 5 are flagged result_verified=False;
+  re-run `python -m src.update_data` later to confirm them before scoring any 2026/27 test.
+basic stats (shots, cards...) taken from football-data for 150 matches (same provider as DataHub, consistent definitions); remaining 5 fall back to FPL values
+FPL vs football-data (2026/27): matched 150, only-left 5, only-right 0, score disagreements 0
+
+====================================================================================================
+7. CROSS-SOURCE CHECKS
+====================================================================================================
+DataHub vs football-data.co.uk (2000/01-2025/26): matched 9880, only-left 0, only-right 0, score disagreements 0
+DataHub vs FPL (2024/25-2025/26): 6 score disagreements -> FPL scores can be stale. DataHub agrees with football-data.co.uk in all 9,880 matches, so DataHub is treated as truth:
+     2024 Newcastle-Man United: FPL 1-1 vs 4-1
+     2024 Leicester-Liverpool: FPL 0-0 vs 0-1
+     2024 Chelsea-Liverpool: FPL 1-0 vs 3-1
+     2024 Liverpool-Arsenal: FPL 2-0 vs 2-2
+     2024 Arsenal-Newcastle: FPL 0-0 vs 1-0
+     2025 Liverpool-Man United: FPL 0-1 vs 1-2
+  Action: those matches keep the DataHub score; their FPL detail stats are blanked (score_consistent=False).
+
+Kaggle epl_final.csv: 9380 rows, seasons 2000/01..2024/25, columns = core football-data columns only (no odds, xG or possession). Downloaded without login.
+  seasons with != 380 rows in Kaggle: {'2003/04': 335, '2004/05': 335, '2024/25': 350}
+DataHub vs Kaggle: matched 9380, only-left 500, only-right 0, score disagreements 0
+  shots mean abs diff DataHub vs Kaggle: 0.000
+  Verdict: overlaps DataHub completely; NOT stacked, used only as this cross-check.
+
+DataHub date vs FPL kickoff date (2024/25-25/26): same day 760, differs 0 (max 0 days)
+shots DataHub vs FPL total_shots: mean home 13.80 vs 13.79; correlation 1.00  (practically identical, so mixing the two sources is safe for shots)
+shots-on-target DataHub vs FPL: mean home 4.67 vs 4.67
+
+====================================================================================================
+8. FPL DETAIL STATS (possession, xG, ...) COVERAGE  -- finished matches
+====================================================================================================
+        matches  possession   xg  big_chances  box_touches  elo
+season                                                         
+2024        380         375  375          375          375  366
+2025        380         379  379          379          379  379
+2026        155         154  154          154          154   17
+total finished matches with possession+xG: 908
+Elo is missing for some 2026/27 rows as expected; the model uses its own Elo, never this column.
+FPL columns that are entirely empty: ['home_distance_covered', 'away_distance_covered', 'home_walking_distance', 'away_walking_distance', 'home_running_distance', 'away_running_distance', 'home_sprinting_distance', 'away_sprinting_distance', 'home_number_of_sprints', 'away_number_of_sprints', 'home_top_speed', 'away_top_speed']
+FPL columns with >20% missing: none
+possession home+away not ~100: 0
+
+====================================================================================================
+9. BOOKMAKER ODDS (benchmark only, never a feature)
+====================================================================================================
+         rows  with_odds            main_source  mean_overround
+2000/01   380          0                      -             NaN
+2001/02   380          0                      -             NaN
+2002/03   380        380                 Bet365           0.116
+2003/04   380        380                 Bet365           0.087
+2004/05   380        380                 Bet365           0.079
+2005/06   380        380  Market avg (Betbrain)           0.094
+2006/07   380        380  Market avg (Betbrain)           0.090
+2007/08   380        380  Market avg (Betbrain)           0.083
+2008/09   380        380  Market avg (Betbrain)           0.073
+2009/10   380        380  Market avg (Betbrain)           0.067
+2010/11   380        380  Market avg (Betbrain)           0.061
+2011/12   380        380  Market avg (Betbrain)           0.061
+2012/13   380        380       Pinnacle closing           0.021
+2013/14   380        380       Pinnacle closing           0.021
+2014/15   380        380       Pinnacle closing           0.020
+2015/16   380        380       Pinnacle closing           0.020
+2016/17   380        380       Pinnacle closing           0.020
+2017/18   380        380       Pinnacle closing           0.021
+2018/19   380        380       Pinnacle closing           0.024
+2019/20   380        380       Pinnacle closing           0.029
+2020/21   380        380       Pinnacle closing           0.024
+2021/22   380        380       Pinnacle closing           0.025
+2022/23   380        380       Pinnacle closing           0.025
+2023/24   380        380       Pinnacle closing           0.029
+2024/25   380        380       Pinnacle closing           0.030
+2025/26   380        380       Pinnacle closing           0.043
+2026/27   150        150     Market avg closing           0.061
+
+finished matches with odds: 9270 of 10035; missing odds in seasons: {'2000/01': 380, '2001/02': 380, '2026/27': 5}
+odds rows with no match in matches.csv: 0
+margin-free bookmaker probabilities: home 0.445 / draw 0.251 / away 0.304; actual rates: H 0.456 / D 0.247 / A 0.297
+bookmaker accuracy (all odds seasons): 0.540; log loss 0.9627   <- sanity check on the reality-check numbers
+
+====================================================================================================
+10. BASELINE SANITY NUMBERS (finished matches, 2000/01 onward)
+====================================================================================================
+home win 0.456  draw 0.249  away win 0.295  -> 'always home' accuracy 0.456
+home-win rate by season: min 0.379 (2020/21), max 0.508 (2009/10)
+
+====================================================================================================
+11. UPCOMING FIXTURES (from FPL)
+====================================================================================================
+225 scheduled matches; next gameweek = GW16
+    kickoff_oslo          home           away
+Sun 20 Dec 15:00      Brighton        Ipswich
+Sun 20 Dec 15:00 Nott'm Forest        Everton
+Sun 20 Dec 15:00    Sunderland Crystal Palace
+Sun 20 Dec 17:30       Arsenal     Man United
+Mon 21 Dec 21:00       Chelsea    Aston Villa
+unfinished matches with a kickoff date earlier than the cutoff: 0  (postponed / rearranged)
+
+====================================================================================================
+SUMMARY
+====================================================================================================
+problems needing attention: 0

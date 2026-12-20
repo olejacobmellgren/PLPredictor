@@ -1,0 +1,52 @@
+# Premier League match outcome predictor
+
+Predicts home win / draw / away win with calibrated probabilities. Priority: honest probabilities over headline accuracy.
+
+## Setup and commands
+```
+./setup_env.sh                       # venv + dependencies (+ XGBoost OpenMP workaround on arm64 macOS)
+.venv/bin/python -m src.update_data  # download DataHub, football-data (odds), FPL Core Insights
+.venv/bin/python -m src.data_report  # data report -> reports/data_report.txt
+.venv/bin/python -m src.features     # leak-free features -> data/processed/features.csv
+.venv/bin/python -m src.evaluate     # walk-forward 2019/20-2024/25: baselines, LogReg, Poisson+DC, average, bookmaker
+.venv/bin/python -m src.selection    # 2025/26: XGBoost, calibration, final model choice
+.venv/bin/python -m src.experiments  # possession/xG experiment
+.venv/bin/python -m src.teamnews && .venv/bin/python -m src.teamnews_eval   # team-news stage
+.venv/bin/python -m src.final_test   # ONE-SHOT test on finished 2026/27 matches (refuses a second run)
+.venv/bin/python -m src.train        # retrain on all finished matches
+.venv/bin/python -m src.predict --next-round
+.venv/bin/python -m src.predict --home "Arsenal" --away "Chelsea"
+.venv/bin/python -m src.predict --next-round --lineups xi.csv   # manual CSV (team,player): lineup mode
+.venv/bin/python -m pytest
+```
+All settings live in `src/config.py`; the single team-name mapping is `data/team_names.csv` (unknown names raise).
+
+## What was built and what was found
+* **Data**: DataHub 2000/01-2025/26 (26 x 380 matches), FPL Core Insights for 2026/27 results and 2024/25+ detail stats, football-data.co.uk for odds (benchmark only, never a feature). Kaggle was a strict subset of DataHub and is only a cross-check.
+* **Features** (69 core): own Elo (K=20, home edge 65, 25% regression between seasons, promoted-team prior), form (5/10/EWM), shots/SOT/conversion/clean sheets, venue form, matchups, shrunk head-to-head, rest, season PPG, promoted flag. Every feature uses strictly earlier dates only.
+* **Leakage defence**: tests change a match's own result and stats and check its features do not move; alter all future matches and check the past does not move; truncated-history equivalence; mutation checks proved the tests fail when a leak is injected. 2026/27 is hidden from the loaders until the one-shot final test.
+* **Models**: outcome rates, always-home, Elo-only, regularised multinomial LogReg, Poisson + Dixon-Coles, XGBoost (shallow, early-stopped on the latest season), simple average.
+* **Chosen**: average of LogReg (C=0.001) and Poisson+DC (alpha=300). No XGBoost (worse), no calibration (no gain), no possession/xG (no clear gain), no team news in probabilities (it hurt).
+
+## Results (log loss, lower is better)
+| | walk-forward 2019/20-24/25 (2,280) | 2025/26 (380) | final test 2026/27 (150 with odds) |
+|---|---|---|---|
+| Outcome rates | 1.0714 | 1.0820 | 1.0894 |
+| Elo only | 0.9812 | 1.0267 | 1.0361 |
+| **Main model** | **0.9719** | **1.0231** | **1.0368** |
+| Bookmaker (margin removed) | 0.9557 | 1.0139 | 1.0417 |
+
+Accuracy: 53.9% walk-forward (bookmaker 55.6%); 2026/27 so far 43.9% (always-home 42.6%). Details, bootstrap intervals, calibration plots and confusion matrices are in `reports/`.
+
+## Honest limitations
+* The model clearly beats naive rates but is only marginally better than Elo alone, and 0.01-0.02 log loss behind the bookmaker over 2,280 matches (significant). On single seasons the gap is within noise.
+* Draws are never the most likely outcome (normal; probabilities are not distorted to force it).
+* The 2026/27 test set is small (155 matches, 5 of them FPL-only results not yet confirmed by football-data); do not over-read it.
+* Team news (FPL weekly snapshots, lineups) did not improve probabilities and clearly hurt with ~600 training matches. Key absences are shown beside predictions as information only. Snapshots are weekly, so late injuries are missed.
+* **Automatic lineups (Highlightly) are built**, with limits you should know about:
+  * `python -m src.check_api` passes for your plan (BASIC, 100 requests/day): 2026/27 matches are visible and a finished match returns a full 11 v 11 lineup. API-Football's free plan could not see 2026/27, so it is not used.
+  * Lineups for upcoming matches appear only shortly before kickoff (observed ~15-60 minutes). Before that the API returns an empty lineup and the prediction stays in `early` mode ("lineups not published yet").
+  * Because lineups/team news did not improve the probabilities, **lineup mode changes the displayed context (key absences, replacements, bench vs not in squad), not the probabilities**: "Change vs early" is always 0.0 pp. Every prediction is logged with its mode and a timestamp in `reports/predictions/prediction_log.csv` so this can be re-tested as data accumulates.
+  * Player names are matched to FPL names within the club (`data/player_map.csv`, overrides in `data/player_overrides.csv` with columns `team,hl_name,fpl_web_name`). Unmatched starters are listed and lower the shown confidence; nothing is guessed silently. On a real finished match 22/22 starters and 18/18 substitutes matched.
+  * Quota: fixtures cached per day, finished lineups cached permanently, the counter is synced with the API's own headers, and nothing is requested beyond 95/day. `--mode auto` only asks for lineups of matches kicking off within 90 minutes.
+  * `--today --watch` polls every 5 minutes from 75 minutes before each kickoff until the lineups arrive, then stops (and drops a match at kickoff).

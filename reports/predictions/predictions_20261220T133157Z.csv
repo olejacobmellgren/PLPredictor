@@ -1,0 +1,2 @@
+Kickoff (Oslo),Mode,Home,Away,Home win,Draw,Away win,Most likely,Change vs early (pp),Main reasons,Key absences,predicted_at_utc,data_cutoff,model_trained_at
+2027-05-31,early,Arsenal,Chelsea,0.6367257904159196,0.2078418862324211,0.15543232335165938,Arsenal win,0.0,h_elo +1702.84 (favours home); Elo gap +170.53 (favours home); Elo gap incl. home edge +235.53 (favours home),Arsenal: none | Chelsea: none,20261220T133157Z,2026-12-19,2026-12-20T13:31:14+00:00

@@ -1,0 +1,17 @@
+{
+ "trained_at_utc": "2026-12-20T13:31:14+00:00",
+ "data_cutoff": "2026-12-19",
+ "n_train_matches": 9275,
+ "choices": {
+  "main_model": "Avg LogReg+Poisson",
+  "logreg_C": 0.001,
+  "poisson_alpha": 300.0,
+  "logreg_features": "core (69)",
+  "xgboost_used": false,
+  "calibration_used": false,
+  "possession_xg_in_model": false,
+  "team_news_in_probabilities": false,
+  "train_seasons": "2002-2025",
+  "seed": 42
+ }
+}

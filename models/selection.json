@@ -1,0 +1,22 @@
+{
+  "main_model": "Avg LogReg+Poisson",
+  "logreg_C": 0.001,
+  "poisson_alpha": 300.0,
+  "xgb": {
+    "max_depth": 2,
+    "min_child_weight": 40,
+    "reg_lambda": 30,
+    "pooled_log_loss": 0.9830657243728638
+  },
+  "temperature": {
+    "Outcome rates": 1.1490164599929655,
+    "Elo only": 1.0620334871141608,
+    "LogReg": 1.023710573031342,
+    "Poisson+DC": 0.9828411761026016,
+    "XGBoost": 1.0252885884283427,
+    "Avg LogReg+Poisson": 0.9953466989166536,
+    "Avg LogReg+Poisson+XGB": 0.9938748086156597
+  },
+  "calibration_used": false,
+  "selection_season": 2025
+}
