@@ -257,3 +257,24 @@ def test_simulation_probabilities_are_consistent():
     s = D.simulate_season(tab, fx, np.array([[0.5, 0.3, 0.2], [0.4, 0.3, 0.3]]), runs=4000).set_index("Team")
     assert np.isclose(s.Title.sum(), 100) and np.isclose(s.Relegation.sum(), 300)
     assert s.loc["A", "Title"] > 90 and s.loc["E", "Relegation"] > s.loc["A", "Relegation"]
+
+
+# ------------------------------------------------------------------------------ bookmaker odds comparison
+def test_margin_is_removed_from_odds():
+    from src.odds_fixtures import margin_free
+    p = margin_free(1.5, 4.5, 6.0)
+    assert np.isclose(sum(p), 1) and p[0] > 0.6 and np.isclose(p[0], (1 / 1.5) / (1 / 1.5 + 1 / 4.5 + 1 / 6))
+
+
+def test_odds_are_attached_only_to_open_fixtures_and_compared_in_whole_points(con):
+    from src import dash_data as D, odds_fixtures as O
+    db.sync_matches(con, pd.DataFrame([match_row("2026|A|B", ko="2026-12-20T15:00:00Z"), match_row("2026|C|D", fin=True, hg=1, ag=0, res="H", ko="2026-12-19T15:00:00Z")]), "2026-12-19T00:00:00Z")
+    o = pd.DataFrame([dict(home="A", away="B", date=pd.Timestamp("2026-12-20"), source="Market average", odds_h=2.0, odds_d=3.5, odds_a=4.0, prob_h=.5, prob_d=.3, prob_a=.2),
+                      dict(home="C", away="D", date=pd.Timestamp("2026-12-19"), source="Market average", odds_h=2.0, odds_d=3.5, odds_a=4.0, prob_h=.5, prob_d=.3, prob_a=.2)])
+    assert O.store(con, o, "2026-12-19T10:00:00Z") == {"stored": 1, "skipped": 1}          # the finished match gets no odds
+    p, m = frames(con); add(con, "2026|A|B", probs=(0.6, 0.25, 0.15))
+    p, m = frames(con)
+    u = D.upcoming(m, p, now=pd.Timestamp("2026-12-20T12:00:00Z"), odds=D.odds_latest.__wrapped__(con) if hasattr(D.odds_latest, "__wrapped__") else db.read(con, "SELECT * FROM odds"))
+    r = u.iloc[0]
+    c = D.vs_bookmakers((r.p_home, r.p_draw, r.p_away), (r.prob_h, r.prob_d, r.prob_a))
+    assert c["model"] == [60, 25, 15] and c["book"] == [50, 30, 20] and c["diff"] == [10, -5, -5]

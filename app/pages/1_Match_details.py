@@ -176,7 +176,7 @@ if len(lu):
         x = last[last.team == team]
         with col:
             st.markdown(f"**{team}**")
-            st.markdown("Starting XI: " + (", ".join(x[x.role == "starter"].player) or "—"))
+            st.markdown("Starting XI: " + (", ".join(x[x.role == "start"].player) or "—"))
             st.caption("Bench: " + (", ".join(x[x.role == "sub"].player) or "—"))
 else:
     st.info("Lineups are not confirmed yet. They usually appear 15–60 minutes before kickoff, then the prediction is updated.")

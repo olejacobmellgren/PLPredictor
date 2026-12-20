@@ -18,7 +18,8 @@ from . import config as C
 
 STATUS = C.UPDATE_LOCK.parent / "update_status.json"
 STEPS = [("Downloading results and odds", ["-m", "src.update_data"]), ("Rebuilding data tables", ["-m", "src.data_report"]), ("Building features", ["-m", "src.features"]),
-         ("Saving results to the database", ["-m", "src.import_history", "--sync-only"]), ("Predicting upcoming matches (and checking lineups)", ["-m", "src.predict", "--next-round"])]
+         ("Saving results to the database", ["-m", "src.import_history", "--sync-only"]), ("Fetching bookmaker odds (optional)", ["-m", "src.odds_fixtures"], True),
+         ("Predicting upcoming matches (and checking lineups)", ["-m", "src.predict", "--next-round"])]
 LOCK_MAX_AGE_S = 20 * 60
 
 
@@ -78,15 +79,19 @@ def run() -> int:
     if not acquire():
         print("An update is already running."); return 2
     try:
-        _write(state="running", started=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), step=0, total=len(STEPS), message="Starting", error=None, finished=None)
-        for i, (msg, args) in enumerate(STEPS, 1):
+        _write(state="running", started=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), step=0, total=len(STEPS), message="Starting", error=None, warning=None, finished=None)
+        warn = None
+        for i, (msg, args, *opt) in enumerate(STEPS, 1):
             _write(step=i, message=msg)
             r = subprocess.run([sys.executable, *args], cwd=C.ROOT, capture_output=True, text=True)
+            if r.returncode != 0 and opt and opt[0]:                         # optional step: note it and carry on
+                warn = f"'{msg}' failed; odds comparison may be missing or old."
+                continue
             if r.returncode != 0:
                 tail = (r.stderr or r.stdout).strip().splitlines()[-1:] or ["no details"]
                 _write(state="failed", error=f"'{msg}' failed: {tail[0][:200]}. Showing the last good data.", finished=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
                 return 1
-        _write(state="done", message="Done", finished=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+        _write(state="done", message="Done", warning=warn, finished=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
         return 0
     finally:
         C.UPDATE_LOCK.unlink(missing_ok=True)

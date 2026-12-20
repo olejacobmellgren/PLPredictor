@@ -31,13 +31,20 @@ def card(r, preds: pd.DataFrame, is_next: bool) -> None:
         ch = ui.fmt_change(D.early_change(preds, r.match_id))
         if ch:
             body += f'<div class="small" style="margin-top:.3rem">{ui.esc(ch)}</div>'
+        if pd.notna(r.prob_h):
+            c = D.vs_bookmakers((r.p_home, r.p_draw, r.p_away), (r.prob_h, r.prob_d, r.prob_a))
+            sg = lambda v: f"▲ {v} higher" if v > 0 else f"▼ {-v} lower" if v < 0 else "same"
+            body += (f'<div class="small" style="margin-top:.45rem" title="Odds from football-data.co.uk, bookmaker margin removed. Shown only for comparison; the model never uses odds.">'
+                     f'<b>Bookmakers</b> ({ui.esc(r.odds_source)}): Home {c["book"][0]}% · Draw {c["book"][1]}% · Away {c["book"][2]}%<br>'
+                     f'<b>Model vs bookmakers</b> (percentage points, model is…): Home {sg(c["diff"][0])} · Draw {sg(c["diff"][1])} · Away {sg(c["diff"][2])}</div>')
         reasons, absences = D.clean(r.main_reasons), D.clean(r.key_absences)
         if reasons:
             body += f'<div class="small muted" style="margin-top:.3rem">Why: {ui.esc(reasons)}</div>'
         if absences:
             body += f'<div class="small muted">Key absences: {ui.esc(absences)}</div>'
     else:
-        body = '<div class="muted" style="margin-top:.4rem">No prediction yet for this match. Click <b>Update now</b> in the sidebar; predictions are made for the next round.</div>'
+        odds_only = f'<div class="small" style="margin-top:.4rem"><b>Bookmakers</b> ({ui.esc(r.odds_source)}): ' + " · ".join(f"{n} {v}%" for n, v in zip(("Home", "Draw", "Away"), H.round_percentages((r.prob_h, r.prob_d, r.prob_a)))) + "</div>" if pd.notna(r.prob_h) else ""
+        body = odds_only + '<div class="muted" style="margin-top:.4rem">No prediction yet for this match. Click <b>Update now</b> in the sidebar; predictions are made for the next round.</div>'
     cls = "card next" if is_next else "card"
     st.markdown(f'<div class="{cls}">{top}{body}</div>', unsafe_allow_html=True)
     if st.button("Match details", key=f"open_{r.match_id}", width="content"):
@@ -51,7 +58,7 @@ def board() -> None:
     except Exception:
         ui.empty_state("No database yet. Run `python -m src.import_history`, then reload.")
         return
-    up = D.upcoming(matches, preds)
+    up = D.upcoming(matches, preds, odds=D.odds_latest())
     if up.empty:
         ui.empty_state("No upcoming matches in the database. Click **Update now** in the sidebar.")
         return
@@ -73,7 +80,7 @@ def board() -> None:
     if labs:
         d = d[d.p_home.notna() & d[["p_home", "p_draw", "p_away"]].max(axis=1).map(H.label_for).isin(labs)]
     n_pred = int(d.p_home.notna().sum())
-    st.caption(f"{len(d)} matches shown, {n_pred} with a prediction. Page checked {pd.Timestamp.now(tz='Europe/Oslo'):%H:%M:%S} (Oslo); refreshes every minute.")
+    st.caption(f"{len(d)} matches shown, {n_pred} with a prediction. Page checked {pd.Timestamp.now(tz='Europe/Oslo'):%H:%M:%S} (Oslo); refreshes every minute. Bookmaker odds are published only for the next round or so, so other matches show none.")
     if up.p_home.notna().sum() == 0:
         ui.empty_state()
     if d.empty:

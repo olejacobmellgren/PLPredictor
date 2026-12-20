@@ -49,13 +49,30 @@ def current_predictions(matches: pd.DataFrame, preds: pd.DataFrame, now=None) ->
     return H.official_predictions(preds, matches, "live")
 
 
-def upcoming(matches: pd.DataFrame, preds: pd.DataFrame, now=None) -> pd.DataFrame:
+def odds_latest(path=None) -> pd.DataFrame:
+    """Latest bookmaker odds snapshot per match (benchmark display only). Empty if none has been fetched."""
+    with db.session(path) as con:
+        o = db.read(con, "SELECT o.* FROM odds o JOIN matches m USING(match_id) WHERE m.kickoff_utc IS NULL OR o.fetched_utc < m.kickoff_utc ORDER BY o.match_id, o.fetched_utc, o.id")
+    return o.groupby("match_id", as_index=False).tail(1).reset_index(drop=True) if len(o) else o
+
+
+def vs_bookmakers(p_model, p_book) -> dict:
+    """Whole-number percentages (each set adds to 100) and the model-minus-bookmaker gap in percentage points, computed from those whole numbers."""
+    m, b = H.round_percentages(p_model), H.round_percentages(p_book)
+    return {"model": m, "book": b, "diff": [x - y for x, y in zip(m, b)]}
+
+
+def upcoming(matches: pd.DataFrame, preds: pd.DataFrame, now=None, odds: pd.DataFrame | None = None) -> pd.DataFrame:
     """Scheduled and kicked-off-but-unfinished matches with their current live prediction (NaN probabilities = no prediction yet)."""
     now_s = db.iso_utc(now or pd.Timestamp.now(tz="UTC"))
     m = matches[(matches.status == "scheduled") & matches.kickoff_utc.notna()].copy()
     m["phase"] = np.where(m.kickoff_utc > now_s, "upcoming", "underway")
     off = current_predictions(matches, preds)[["match_id", "mode", "p_home", "p_draw", "p_away", "created_utc", "main_reasons", "key_absences", "lineup_confidence", "model_version"]]
     d = m.merge(off, on="match_id", how="left").sort_values(["kickoff_utc", "match_id"]).reset_index(drop=True)
+    if odds is not None and len(odds):
+        d = d.merge(odds[["match_id", "source", "prob_h", "prob_d", "prob_a", "fetched_utc"]].rename(columns={"source": "odds_source", "fetched_utc": "odds_fetched"}), on="match_id", how="left")
+    else:
+        d = d.assign(odds_source=None, prob_h=np.nan, prob_d=np.nan, prob_a=np.nan, odds_fetched=None)
     return d
 
 

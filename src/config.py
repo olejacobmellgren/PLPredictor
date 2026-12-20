@@ -116,3 +116,4 @@ TEAM_MIN_MATCHES = 20               # below this many matches a team's numbers c
 STALE_HOURS = {"results": 36, "team_news": 48, "lineups": 24, "predictions": 36}
 UPCOMING_REFRESH_S = 60
 UPDATE_LOCK = ROOT / "data" / "cache" / "update.lock"
+FOOTBALL_DATA_FIXTURES = "https://www.football-data.co.uk/fixtures.csv"   # upcoming-round odds (benchmark display only, never a model input)

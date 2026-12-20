@@ -38,6 +38,10 @@ CREATE TRIGGER IF NOT EXISTS predictions_no_delete BEFORE DELETE ON predictions 
 CREATE TABLE IF NOT EXISTS lineups (
     id INTEGER PRIMARY KEY AUTOINCREMENT, match_id TEXT NOT NULL REFERENCES matches(match_id), fetched_utc TEXT NOT NULL,
     team TEXT NOT NULL, player TEXT NOT NULL, role TEXT NOT NULL CHECK (role IN ('start','sub')), UNIQUE (match_id, fetched_utc, team, player, role));
+CREATE TABLE IF NOT EXISTS odds (
+    id INTEGER PRIMARY KEY AUTOINCREMENT, match_id TEXT NOT NULL REFERENCES matches(match_id), fetched_utc TEXT NOT NULL, source TEXT NOT NULL,
+    odds_h REAL NOT NULL, odds_d REAL NOT NULL, odds_a REAL NOT NULL, prob_h REAL NOT NULL, prob_d REAL NOT NULL, prob_a REAL NOT NULL,
+    UNIQUE (match_id, fetched_utc, source));
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_utc TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS ix_pred_match ON predictions(match_id, created_utc);
 """
