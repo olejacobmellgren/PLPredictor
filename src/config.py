@@ -106,3 +106,13 @@ WATCH_INTERVAL_S = 300
 LINEUP_CACHE = ROOT / "data" / "cache" / "highlightly"
 PLAYER_MAP_FILE = ROOT / "data" / "player_map.csv"            # written automatically
 PLAYER_OVERRIDES_FILE = ROOT / "data" / "player_overrides.csv"  # manual: team,hl_name,fpl_web_name (wins over automatic matching)
+
+# ---- dashboard -----------------------------------------------------------------------------
+DB_PATH = ROOT / "data" / "predictions.db"
+LABEL_CLEAR = 0.60                  # top probability >= this: "Clear favourite"
+LABEL_LEANING = 0.45                # >= this: "Leaning"; below: "Too close to call"
+MIN_LIVE_MATCHES = 50               # below this many scored live matches: "Too early to judge"
+TEAM_MIN_MATCHES = 20               # below this many matches a team's numbers carry a small-sample warning
+STALE_HOURS = {"results": 36, "team_news": 48, "lineups": 24, "predictions": 36}
+UPCOMING_REFRESH_S = 60
+UPDATE_LOCK = ROOT / "data" / "cache" / "update.lock"

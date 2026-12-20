@@ -38,6 +38,22 @@ All settings live in `src/config.py`; the single team-name mapping is `data/team
 
 Accuracy: 53.9% walk-forward (bookmaker 55.6%); 2026/27 so far 43.9% (always-home 42.6%). Details, bootstrap intervals, calibration plots and confusion matrices are in `reports/`.
 
+## Dashboard
+A local Streamlit app (Plotly charts, SQLite storage). It reuses the existing prediction and feature code and never retrains the model.
+```
+.venv/bin/python -m src.import_history   # build/refresh data/predictions.db (safe to run any number of times)
+.venv/bin/streamlit run app/Home.py      # open http://localhost:8501
+```
+Pages: **Upcoming** (home), **Match details**, **Results**, **Model performance**, **Teams**, **Table** (with an optional 10,000-run season simulation).
+
+- **Database (`data/predictions.db`, git-ignored):** matches, predictions, lineups. Predictions are append-only (the database refuses edits and deletes); every update is a new row. A prediction counts as `live` only if it was created before kickoff. The official prediction for a match is the last live one before kickoff. Earlier ones are kept to show how it changed.
+- **Live vs backtest:** old matches are filled with walk-forward backtests (a model trained only on earlier seasons), labelled `backtest`. Pages make you pick one; the two are never added together. "Too early to judge" shows below 50 live matches.
+- **Hit** = the most likely outcome happened. Hit rate, log loss and n are always shown together.
+- **Update now** (sidebar) runs `src.update_job`: results/odds/FPL download, data rebuild, features, sync, then `predict --next-round`. A lock file stops two runs at once; if a step fails the last good data stays. `python -m src.predict --watch` writes to the same database. Only the update and `predict` ever call the lineup API; opening a page reads the database only.
+- **Thresholds** (labels, stale hours, minimum matches) are in `src/config.py`.
+- Missing data is left out, not filled in: no lineups stored yet means the page says so; absences and reasons appear only if stored with the prediction (the early imported rows have none).
+- Limits: the driver chart explains only the logistic-regression half of the model; the simulation uses today's ratings for every remaining match and ignores injuries, so treat it as rough.
+
 ## Honest limitations
 * The model clearly beats naive rates but is only marginally better than Elo alone, and 0.01-0.02 log loss behind the bookmaker over 2,280 matches (significant). On single seasons the gap is within noise.
 * Draws are never the most likely outcome (normal; probabilities are not distorted to force it).

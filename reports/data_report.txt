@@ -54,7 +54,7 @@ data cutoff (latest finished match): 2026-12-19
 ====================================================================================================
 4. TEAM NAMES
 ====================================================================================================
-mapping file: data/team_names.csv  (51 aliases -> 46 clubs)
+mapping file: data/team_names.csv  (55 aliases -> 46 clubs)
 unmatched team names after mapping: none
 Unknown names in any source make loading raise UnknownTeamError (tested in tests/test_team_names.py).
 Aliases actually used (source name -> canonical): Man Utd->Man United, Spurs->Tottenham, Coventry City->Coventry, Hull City->Hull, Ipswich Town->Ipswich (FPL teams.csv)
@@ -67,35 +67,19 @@ count of missing values per season (columns with any missing):
 season         2000  2001  2002  2003  2004  2005  2006  2007  2008  2009  2010  2011  2012  2013  2014  2015  2016  2017  2018  2019  2020  2021  2022  2023  2024  2025  2026
 ht_home_goals     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     5
 ht_away_goals     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     5
-home_shots        2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
-away_shots        2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1     0     0     0     0     1
-home_sot          2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
-away_sot          2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1     0     0     0     0     1
-home_fouls        0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
-away_fouls        0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
-home_corners      0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
-away_corners      0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
-home_yellow       0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
-away_yellow       0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
-home_red          0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
-away_red          0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1
+home_shots        2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0
+away_shots        2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1     0     0     0     0     0
+home_sot          2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0
+away_sot          2     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     1     0     0     0     0     0
 referee           0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     0     5
 
 % missing overall:
 ht_home_goals    0.05
 ht_away_goals    0.05
-home_shots       0.03
-away_shots       0.04
-home_sot         0.03
-away_sot         0.04
-home_fouls       0.01
-away_fouls       0.01
-home_corners     0.01
-away_corners     0.01
-home_yellow      0.01
-away_yellow      0.01
-home_red         0.01
-away_red         0.01
+home_shots       0.02
+away_shots       0.03
+home_sot         0.02
+away_sot         0.03
 referee          0.05
 
 result letter inconsistent with goals: 0
@@ -153,8 +137,8 @@ shots-on-target DataHub vs FPL: mean home 4.67 vs 4.67
 season                                                         
 2024        380         375  375          375          375  366
 2025        380         379  379          379          379  379
-2026        155         154  154          154          154   17
-total finished matches with possession+xG: 908
+2026        155         155  155          155          155   17
+total finished matches with possession+xG: 909
 Elo is missing for some 2026/27 rows as expected; the model uses its own Elo, never this column.
 FPL columns that are entirely empty: ['home_distance_covered', 'away_distance_covered', 'home_walking_distance', 'away_walking_distance', 'home_running_distance', 'away_running_distance', 'home_sprinting_distance', 'away_sprinting_distance', 'home_number_of_sprints', 'away_number_of_sprints', 'home_top_speed', 'away_top_speed']
 FPL columns with >20% missing: none

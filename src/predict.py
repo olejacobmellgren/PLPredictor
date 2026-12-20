@@ -97,18 +97,18 @@ def load_model():
     return d["model"], d["meta"]
 
 
-def reasons(model, row: pd.Series, k: int = 3) -> str:
-    """Top feature contributions to the home-vs-away log-odds from the logistic-regression component (coef x standardised value)."""
+def reason_items(model, row: pd.Series, k: int = 3) -> list[dict]:
+    """Top feature contributions to the home-vs-away log-odds from the logistic-regression component (coef x standardised value).
+    Positive = pushes towards a home win. Real feature values only."""
     from .features import CORE_FEATURE_COLS
     lr = model.members[0]; sc, clf = lr.m.steps[0][1], lr.m.steps[1][1]
     z = (row[CORE_FEATURE_COLS].astype(float).values - sc.mean_) / sc.scale_
     contrib = (clf.coef_[0] - clf.coef_[2]) * z
-    top = np.argsort(-np.abs(contrib))[:k]
-    parts = []
-    for j in top:
-        c = CORE_FEATURE_COLS[j]
-        parts.append(f"{label(c, row)} ({'favours home' if contrib[j] > 0 else 'favours away'})")
-    return "; ".join(parts)
+    return [{"feature": CORE_FEATURE_COLS[j], "text": label(CORE_FEATURE_COLS[j], row), "contribution": float(contrib[j])} for j in np.argsort(-np.abs(contrib))[:k]]
+
+
+def reasons(model, row: pd.Series, k: int = 3) -> str:
+    return "; ".join(f"{i['text']} ({'favours home' if i['contribution'] > 0 else 'favours away'})" for i in reason_items(model, row, k))
 
 
 _STAT = {"pts5": "points/game last 5", "pts10": "points/game last 10", "gf5": "goals for last 5", "ga5": "goals against last 5", "gf10": "goals for last 10", "ga10": "goals against last 10",
@@ -226,11 +226,12 @@ def evaluate_match(ctx: Ctx, r, now) -> dict:
     p = p_early.copy()                       # team news is not in the probabilities (it did not help), so lineup == early
     row = {**base, "Mode": mode, "Home win": p[0], "Draw": p[1], "Away win": p[2], "Change vs early (pp)": float(np.abs(p - p_early).max() * 100),
            "Most likely": {0: r["home"] + " win", 1: "Draw", 2: r["away"] + " win"}[int(p.argmax())], "Main reasons": reasons(ctx.model, r), "_mode": mode,
-           "_p_early": p_early, "_p": p, "_match_id": r["match_id"], "Note": note + (f"; {err}" if err else "")}
+           "_p_early": p_early, "_p": p, "_match_id": r["match_id"], "_kickoff": ko, "Note": note + (f"; {err}" if err else "")}
     if mode == "lineup" and not ctx.el.empty:
         rep = {t: lineup_report(t, lu.home_xi if t == r["home"] else lu.away_xi, lu.home_subs if t == r["home"] else lu.away_subs, ctx.el) for t in (r["home"], r["away"])}
         row["Key absences"] = " | ".join(f"{t}: {', '.join(v['absent']) or 'none'}" for t, v in rep.items())
         row["Replacements"] = " | ".join(f"{t}: {', '.join(v['replacements']) or 'none'}" for t, v in rep.items())
+        row["_lineup"] = lu
         un = [f"{t}: {', '.join(v['unmatched'])}" for t, v in rep.items() if v["unmatched"]]
         conf = min(v["conf"] for v in rep.values())
         row["Confidence"] = "full" if not un else f"reduced ({int(conf * 11)}/11 matched; unmatched {'; '.join(un)})"
@@ -250,10 +251,36 @@ def log_predictions(rows: list[dict], meta: dict) -> None:
             continue
         recs.append({"predicted_at_utc": ts, "match_id": r["_match_id"], "mode": r["Mode"], "p_home": r["_p"][0], "p_draw": r["_p"][1], "p_away": r["_p"][2],
                      "data_cutoff": meta["data_cutoff"], "model_trained_at": meta["trained_at_utc"], "confidence": r.get("Confidence")})
+    _to_db(rows, meta, ts)
     if recs:
         f = C.REPORTS_DIR / "predictions" / "prediction_log.csv"
         pd.DataFrame(recs).to_csv(f, mode="a", header=not f.exists(), index=False)
         pd.DataFrame(recs).to_csv(C.REPORTS_DIR / "predictions" / f"predictions_{ts.replace(':', '')}.csv", index=False)
+
+
+def _to_db(rows: list[dict], meta: dict, ts: str) -> None:
+    """Also append to the dashboard database (append-only). Ad-hoc pairings that are not scheduled fixtures are not stored."""
+    from . import db
+    from .import_history import match_frame, model_version
+    todo = [r for r in rows if "_p" in r and not str(r["_match_id"]).startswith("adhoc|")]
+    if not todo:
+        return
+    with db.session() as con:
+        known = {x[0] for x in con.execute("SELECT match_id FROM matches")}
+        if any(r["_match_id"] not in known for r in todo):
+            db.sync_matches(con, match_frame())
+        for r in todo:
+            try:
+                db.add_prediction(con, match_id=r["_match_id"], created_utc=ts, kickoff_utc=r["_kickoff"], mode=r["Mode"], probs=r["_p"], model_version=model_version("live", meta["trained_at_utc"]),
+                                  source="live", data_cutoff=meta["data_cutoff"], main_reasons=r.get("Main reasons"), key_absences=r.get("Key absences") if r.get("Key absences") != "n/a" else None,
+                                  lineup_confidence=r.get("Confidence"))
+            except db.PredictionRejected as e:
+                print("not stored as live:", e)
+            lu = r.get("_lineup")
+            if lu is not None and r["Mode"] == "lineup":
+                for team, xi, subs in ((r["Match"].split(" v ")[0], lu.home_xi, lu.home_subs), (r["Match"].split(" v ")[1], lu.away_xi, lu.away_subs)):
+                    db.add_lineup(con, r["_match_id"], ts, team, [p.name for p in xi], [p.name for p in subs])
+        db.set_meta(con, "last_prediction_run", ts)
 
 
 def show(rows: list[dict]) -> None:

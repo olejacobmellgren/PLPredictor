@@ -1,0 +1,88 @@
+"""Upcoming predictions."""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, Path(__file__).resolve().parent.as_posix())
+import pandas as pd
+import streamlit as st
+import ui
+
+from src import config as C
+from src import dash_data as D
+from src import history as H
+
+ui.setup("Upcoming")
+st.title("Upcoming matches")
+st.caption("Chances of a home win, a draw and an away win. A prediction is a probability, not a promise: even a 70% favourite fails to win about 3 times in 10.")
+
+
+def card(r, preds: pd.DataFrame, is_next: bool) -> None:
+    ko = H.to_oslo(r.kickoff_utc)
+    has = pd.notna(r.p_home)
+    badges = (ui.mode_badge(r.mode) if has else "") + (' <span class="badge next">Next kickoff</span>' if is_next else "") + (' <span class="badge">Underway or awaiting result</span>' if r.phase == "underway" else "")
+    top = f'<div class="row"><span class="teams">{ui.team_html(r.home)} <span class="muted">v</span> {ui.team_html(r.away)}</span><span>{ko:%H:%M} {badges}</span></div>'
+    if has:
+        txt, t = ui.top_text(r.p_home, r.p_draw, r.p_away, r.home, r.away)
+        pr = max(r.p_home, r.p_draw, r.p_away)
+        body = ui.prob_bar(r.p_home, r.p_draw, r.p_away, r.home, r.away)
+        body += f'<div class="row small" style="margin-top:.35rem"><span>Most likely: <b>{ui.ICON[t]} {ui.esc(txt)}</b> ({H.round_percentages((r.p_home, r.p_draw, r.p_away))[("H", "D", "A").index(t)]}%)</span>{ui.label_badge(pr)}</div>'
+        ch = ui.fmt_change(D.early_change(preds, r.match_id))
+        if ch:
+            body += f'<div class="small" style="margin-top:.3rem">{ui.esc(ch)}</div>'
+        reasons, absences = D.clean(r.main_reasons), D.clean(r.key_absences)
+        if reasons:
+            body += f'<div class="small muted" style="margin-top:.3rem">Why: {ui.esc(reasons)}</div>'
+        if absences:
+            body += f'<div class="small muted">Key absences: {ui.esc(absences)}</div>'
+    else:
+        body = '<div class="muted" style="margin-top:.4rem">No prediction yet for this match. Click <b>Update now</b> in the sidebar; predictions are made for the next round.</div>'
+    cls = "card next" if is_next else "card"
+    st.markdown(f'<div class="{cls}">{top}{body}</div>', unsafe_allow_html=True)
+    if st.button("Match details", key=f"open_{r.match_id}", width="content"):
+        ui.open_match(r.match_id)
+
+
+@st.fragment(run_every=C.UPCOMING_REFRESH_S)            # refreshes by itself every minute; only reads the database, never an API
+def board() -> None:
+    try:
+        matches, preds, _ = D.frames()
+    except Exception:
+        ui.empty_state("No database yet. Run `python -m src.import_history`, then reload.")
+        return
+    up = D.upcoming(matches, preds)
+    if up.empty:
+        ui.empty_state("No upcoming matches in the database. Click **Update now** in the sidebar.")
+        return
+    up["oslo_date"] = up.kickoff_utc.map(lambda x: H.to_oslo(x).date())
+    next_id = up[up.phase == "upcoming"].match_id.iloc[0] if (up.phase == "upcoming").any() else None
+    today = pd.Timestamp.now(tz="Europe/Oslo").date()
+
+    with st.expander("Filters", expanded=False):
+        c1, c2, c3 = st.columns(3)
+        teams = c1.multiselect("Team", sorted(set(up.home) | set(up.away)), key="f_team")
+        lo = up.oslo_date.min()
+        dates = c2.date_input("Dates", value=(max(today, lo), (pd.Timestamp(max(today, lo)) + pd.Timedelta(days=7)).date()), min_value=lo, max_value=up.oslo_date.max(), key="f_dates")
+        labs = c3.multiselect("Label", ["Clear favourite", "Leaning", "Too close to call"], key="f_label")
+    d = up
+    if teams:
+        d = d[d.home.isin(teams) | d.away.isin(teams)]
+    if isinstance(dates, tuple) and len(dates) == 2:
+        d = d[(d.oslo_date >= dates[0]) & (d.oslo_date <= dates[1])]
+    if labs:
+        d = d[d.p_home.notna() & d[["p_home", "p_draw", "p_away"]].max(axis=1).map(H.label_for).isin(labs)]
+    n_pred = int(d.p_home.notna().sum())
+    st.caption(f"{len(d)} matches shown, {n_pred} with a prediction. Page checked {pd.Timestamp.now(tz='Europe/Oslo'):%H:%M:%S} (Oslo); refreshes every minute.")
+    if up.p_home.notna().sum() == 0:
+        ui.empty_state()
+    if d.empty:
+        st.warning("No matches match these filters. Widen the dates or clear a filter.")
+    for day, g in d.groupby("oslo_date", sort=True):
+        st.subheader(pd.Timestamp(day).strftime("%A %d %B"))
+        for r in g.itertuples():
+            card(r, preds, r.match_id == next_id)
+
+
+board()
+ui.footer()

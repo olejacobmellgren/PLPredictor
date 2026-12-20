@@ -6,3 +6,5 @@ scipy>=1.13
 matplotlib>=3.8
 requests>=2.31
 pytest>=8.0
+streamlit>=1.40
+plotly>=5.20

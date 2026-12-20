@@ -7,3 +7,6 @@ data/raw/
 data/cache/
 .DS_Store
 data/processed/
+data/predictions.db
+data/cache/update.lock
+data/cache/update_status.json
