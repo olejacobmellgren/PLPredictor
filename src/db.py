@@ -1,5 +1,6 @@
 """SQLite store for matches, predictions, lineups and results.
 
+BETS are the user's own private records (typed in by hand, never fetched, never used by the model); they can be edited and deleted. A bet is a ticket (stake) with one or more legs (single = 1 leg, combo = 2+).
 PREDICTIONS ARE APPEND-ONLY: triggers abort any UPDATE or DELETE. A prediction may only be labelled `live` if it was created strictly
 before its kickoff (CHECK constraint). All timestamps are UTC strings 'YYYY-MM-DDTHH:MM:SSZ' so text comparison is time comparison."""
 from __future__ import annotations
@@ -42,6 +43,15 @@ CREATE TABLE IF NOT EXISTS odds (
     id INTEGER PRIMARY KEY AUTOINCREMENT, match_id TEXT NOT NULL REFERENCES matches(match_id), fetched_utc TEXT NOT NULL, source TEXT NOT NULL,
     odds_h REAL NOT NULL, odds_d REAL NOT NULL, odds_a REAL NOT NULL, prob_h REAL NOT NULL, prob_d REAL NOT NULL, prob_a REAL NOT NULL,
     UNIQUE (match_id, fetched_utc, source));
+CREATE TABLE IF NOT EXISTS bets (
+    id INTEGER PRIMARY KEY AUTOINCREMENT, stake REAL NOT NULL CHECK (stake > 0), placed_utc TEXT NOT NULL, bookmaker TEXT, note TEXT,
+    void INTEGER NOT NULL DEFAULT 0 CHECK (void IN (0,1)), created_utc TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS bet_legs (
+    id INTEGER PRIMARY KEY AUTOINCREMENT, bet_id INTEGER NOT NULL REFERENCES bets(id) ON DELETE CASCADE, match_id TEXT NOT NULL REFERENCES matches(match_id),
+    outcome TEXT NOT NULL CHECK (outcome IN ('H','D','A')), odds REAL NOT NULL CHECK (odds > 1.0), void INTEGER NOT NULL DEFAULT 0 CHECK (void IN (0,1)),
+    UNIQUE (bet_id, match_id));
+CREATE INDEX IF NOT EXISTS ix_legs_bet ON bet_legs(bet_id);
+CREATE INDEX IF NOT EXISTS ix_legs_match ON bet_legs(match_id);
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_utc TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS ix_pred_match ON predictions(match_id, created_utc);
 """
@@ -66,8 +76,28 @@ def connect(path=None) -> sqlite3.Connection:
     con = sqlite3.connect(p, timeout=30)
     con.row_factory = sqlite3.Row
     con.execute("PRAGMA foreign_keys = ON")
+    old = _old_bets_table(con)
     con.executescript(SCHEMA)
+    if old:
+        _migrate_bets(con)
     return con
+
+
+def _old_bets_table(con) -> bool:
+    """First version of the bets table had one match per row (columns match_id/outcome/odds). Detect it so it can be converted to ticket + legs."""
+    cols = [r[1] for r in con.execute("PRAGMA table_info(bets)")]
+    if "match_id" in cols:
+        con.execute("ALTER TABLE bets RENAME TO bets_v1")
+        return True
+    return False
+
+
+def _migrate_bets(con) -> None:
+    """Each old bet becomes a ticket with a single leg (same id, nothing lost)."""
+    con.execute("INSERT INTO bets(id,stake,placed_utc,bookmaker,note,void,created_utc) SELECT id,stake,placed_utc,bookmaker,note,void,created_utc FROM bets_v1")
+    con.execute("INSERT INTO bet_legs(bet_id,match_id,outcome,odds,void) SELECT id,match_id,outcome,odds,0 FROM bets_v1")
+    con.execute("DROP TABLE bets_v1")
+    con.commit()
 
 
 @contextmanager

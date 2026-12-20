@@ -60,6 +60,9 @@ Seventeen ideas were tested with leakage tests, a paired bootstrap over whole ro
 - Stage 4 comparison: `python -m src.stage4`.
 - Code is in `src/hypotheses/`; 2026/27 data is hidden from all of it.
 
+## My bets page
+`app/pages/6_Bets.py` lets you log bets you placed, single or combo (one stake on several matches: odds multiply and every match must win), with pick, decimal odds and stake in NOK and shows won/lost/open, profit, ROI, hit rate, running profit, a breakdown by month and by pick, and what the model said when you bet. Accounting rules are in `src/bets.py` (win = stake x odds returned, loss = nothing, void = refund; open bets are never given a profit). Bets are typed in by hand and stored only in the git-ignored local database `data/predictions.db`; the model never uses them.
+
 ## Honest limitations
 * The model clearly beats naive rates but is only marginally better than Elo alone, and 0.01-0.02 log loss behind the bookmaker over 2,280 matches (significant). On single seasons the gap is within noise.
 * Draws are never the most likely outcome (normal; probabilities are not distorted to force it).
