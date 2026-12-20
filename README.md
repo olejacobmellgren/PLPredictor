@@ -54,6 +54,12 @@ Pages: **Upcoming** (home), **Match details**, **Results**, **Model performance*
 - Missing data is left out, not filled in: no lineups stored yet means the page says so; absences and reasons appear only if stored with the prediction (the early imported rows have none).
 - Limits: the driver chart explains only the logistic-regression half of the model; the simulation uses today's ratings for every remaining match and ignores injuries, so treat it as rough.
 
+## Hypothesis testing (model-improvement study)
+Seventeen ideas were tested with leakage tests, a paired bootstrap over whole rounds and Benjamini-Hochberg correction. Outcome: no candidate beat the deployed model, which is unchanged. Start with `reports/hypotheses_summary.md`; full results in `reports/hypotheses.md`, the pre-registered plan and decision log in `reports/hypothesis_plan.md`, the Stage 4 comparison in `reports/final_model.md`.
+- Run one hypothesis: `python -m src.hypotheses --id 5`; all: `--all`; rebuild the report: `--report`.
+- Stage 4 comparison: `python -m src.stage4`.
+- Code is in `src/hypotheses/`; 2026/27 data is hidden from all of it.
+
 ## Honest limitations
 * The model clearly beats naive rates but is only marginally better than Elo alone, and 0.01-0.02 log loss behind the bookmaker over 2,280 matches (significant). On single seasons the gap is within noise.
 * Draws are never the most likely outcome (normal; probabilities are not distorted to force it).

@@ -1,0 +1,573 @@
+season,round,leg,date,source_url,home,away,pl_home,pl_away,div1_marker
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Swansea,Barnsley,True,False,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Yeovil Town,West Brom,False,True,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,West Ham,Crewe Alexandra,True,False,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Reading,Peterborough United,True,False,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Sheffield Wednesday,Fulham,False,True,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,QPR,Walsall,True,False,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Stevenage,Southampton,False,True,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Nott'm Forest,Wigan,False,True,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Stoke,Swindon Town,True,False,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Aston Villa,Tranmere Rovers,True,False,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Sunderland,Morecambe,True,False,True
+2012,Second round,,2012-08-28,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Norwich,Scunthorpe United,True,False,True
+2012,Second round,,2012-08-29,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Second_round,Everton,Leyton Orient,True,False,True
+2012,Third round,,2012-09-25,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,West Ham,Wigan,True,True,True
+2012,Third round,,2012-09-25,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Leeds,Everton,False,True,True
+2012,Third round,,2012-09-25,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Southampton,Sheffield Wednesday,True,False,True
+2012,Third round,,2012-09-25,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Chelsea,Wolves,True,False,True
+2012,Third round,,2012-09-25,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Crawley Town,Swansea,False,True,True
+2012,Third round,,2012-09-25,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Man City,Aston Villa,True,True,True
+2012,Third round,,2012-09-25,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Milton Keynes Dons,Sunderland,False,True,True
+2012,Third round,,2012-09-26,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Man United,Newcastle,True,True,True
+2012,Third round,,2012-09-26,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,QPR,Reading,True,True,True
+2012,Third round,,2012-09-26,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Norwich,Doncaster Rovers,True,False,True
+2012,Third round,,2012-09-26,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,West Brom,Liverpool,True,True,True
+2012,Third round,,2012-09-26,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Arsenal,Coventry,True,False,True
+2012,Third round,,2012-09-26,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Third_round,Carlisle United,Tottenham,False,True,True
+2012,Fourth round,,2012-10-30,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Fourth_round,Swindon Town,Aston Villa,False,True,True
+2012,Fourth round,,2012-10-30,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Fourth_round,Wigan,Bradford City,True,False,True
+2012,Fourth round,,2012-10-30,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Fourth_round,Leeds,Southampton,False,True,True
+2012,Fourth round,,2012-10-30,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Fourth_round,Reading,Arsenal,True,True,True
+2012,Fourth round,,2012-10-30,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Fourth_round,Sunderland,Middlesbrough,True,False,True
+2012,Fourth round,,2012-10-31,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Fourth_round,Chelsea,Man United,True,True,True
+2012,Fourth round,,2012-10-31,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Fourth_round,Norwich,Tottenham,True,True,True
+2012,Fourth round,,2012-10-31,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Fourth_round,Liverpool,Swansea,True,True,True
+2012,Quarter-finals,,2012-12-11,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Quarter-finals,Norwich,Aston Villa,True,True,True
+2012,Quarter-finals,,2012-12-11,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Quarter-finals,Bradford City,Arsenal,False,True,True
+2012,Quarter-finals,,2012-12-12,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Quarter-finals,Swansea,Middlesbrough,True,False,True
+2012,Quarter-finals,,2012-12-19,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Quarter-finals,Leeds,Chelsea,False,True,True
+2012,Semi-finals,First leg,2013-01-08,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Semi-finals,Bradford City,Aston Villa,False,True,True
+2012,Semi-finals,First leg,2013-01-09,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Semi-finals,Chelsea,Swansea,True,True,True
+2012,Semi-finals,Second leg,2013-01-22,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Semi-finals,Aston Villa,Bradford City,True,False,True
+2012,Semi-finals,Second leg,2013-01-23,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Semi-finals,Swansea,Chelsea,True,True,True
+2012,Final,,2013-02-24,https://en.wikipedia.org/wiki/2012%E2%80%9313_Football_League_Cup#Final,Bradford City,Swansea,False,True,False
+2013,Second round,,2013-08-27,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Sunderland,Milton Keynes Dons,True,False,True
+2013,Second round,,2013-08-27,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,West Brom,Newport County,True,False,True
+2013,Second round,,2013-08-27,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Bristol City,Crystal Palace,False,True,True
+2013,Second round,,2013-08-27,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Barnsley,Southampton,False,True,True
+2013,Second round,,2013-08-27,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Burton Albion,Fulham,False,True,True
+2013,Second round,,2013-08-27,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Liverpool,Notts County,True,False,True
+2013,Second round,,2013-08-27,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Norwich,Bury,True,False,True
+2013,Second round,,2013-08-27,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Leyton Orient,Hull,False,True,True
+2013,Second round,,2013-08-27,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,West Ham,Cheltenham Town,True,False,True
+2013,Second round,,2013-08-28,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Everton,Stevenage,True,False,True
+2013,Second round,,2013-08-28,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Stoke,Walsall,True,False,True
+2013,Second round,,2013-08-28,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Aston Villa,Rotherham United,True,False,True
+2013,Second round,,2013-08-28,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Morecambe,Newcastle,False,True,True
+2013,Second round,,2013-08-28,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Second_round,Accrington Stanley,Cardiff,False,True,True
+2013,Third round,,2013-09-24,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Sunderland,Peterborough United,True,False,True
+2013,Third round,,2013-09-24,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,West Ham,Cardiff,True,True,True
+2013,Third round,,2013-09-24,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Man City,Wigan,True,False,True
+2013,Third round,,2013-09-24,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Southampton,Bristol City,True,False,True
+2013,Third round,,2013-09-24,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Swindon Town,Chelsea,False,True,True
+2013,Third round,,2013-09-24,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Watford,Norwich,False,True,True
+2013,Third round,,2013-09-24,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Aston Villa,Tottenham,True,True,True
+2013,Third round,,2013-09-24,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Hull,Huddersfield,True,False,True
+2013,Third round,,2013-09-24,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Fulham,Everton,True,True,True
+2013,Third round,,2013-09-25,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Man United,Liverpool,True,True,True
+2013,Third round,,2013-09-25,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Newcastle,Leeds,True,False,True
+2013,Third round,,2013-09-25,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,West Brom,Arsenal,True,True,True
+2013,Third round,,2013-09-25,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Tranmere Rovers,Stoke,False,True,True
+2013,Third round,,2013-09-25,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Third_round,Birmingham City,Swansea,False,True,True
+2013,Fourth round,,2013-10-29,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Fourth_round,Leicester,Fulham,False,True,True
+2013,Fourth round,,2013-10-29,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Fourth_round,Birmingham City,Stoke,False,True,True
+2013,Fourth round,,2013-10-29,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Fourth_round,Man United,Norwich,True,True,True
+2013,Fourth round,,2013-10-29,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Fourth_round,Burnley,West Ham,False,True,True
+2013,Fourth round,,2013-10-29,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Fourth_round,Arsenal,Chelsea,True,True,True
+2013,Fourth round,,2013-10-30,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Fourth_round,Tottenham,Hull,True,True,True
+2013,Fourth round,,2013-10-30,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Fourth_round,Newcastle,Man City,True,True,True
+2013,Fourth round,,2013-11-06,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Fourth_round,Sunderland,Southampton,True,True,True
+2013,Quarter-finals,,2013-12-17,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Quarter-finals,Leicester,Man City,False,True,True
+2013,Quarter-finals,,2013-12-17,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Quarter-finals,Sunderland,Chelsea,True,True,True
+2013,Quarter-finals,,2013-12-18,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Quarter-finals,Stoke,Man United,True,True,True
+2013,Quarter-finals,,2013-12-18,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Quarter-finals,Tottenham,West Ham,True,True,True
+2013,Semi-finals,First leg,2014-01-07,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Semi-finals,Sunderland,Man United,True,True,True
+2013,Semi-finals,First leg,2014-01-08,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Semi-finals,Man City,West Ham,True,True,True
+2013,Semi-finals,Second leg,2014-01-21,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Semi-finals,West Ham,Man City,True,True,True
+2013,Semi-finals,Second leg,2014-01-22,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Semi-finals,Man United,Sunderland,True,True,True
+2013,Final,,2014-03-02,https://en.wikipedia.org/wiki/2013%E2%80%9314_Football_League_Cup#Final,Man City,Sunderland,True,True,True
+2014,Second round,,2014-08-26,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Swansea,Rotherham United,True,False,True
+2014,Second round,,2014-08-26,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Millwall,Southampton,False,True,True
+2014,Second round,,2014-08-26,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,West Ham,Sheffield United,True,False,True
+2014,Second round,,2014-08-26,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Leicester,Shrewsbury Town,True,False,True
+2014,Second round,,2014-08-26,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Gillingham,Newcastle,False,True,True
+2014,Second round,,2014-08-26,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Burnley,Sheffield Wednesday,True,False,True
+2014,Second round,,2014-08-26,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Walsall,Crystal Palace,False,True,True
+2014,Second round,,2014-08-26,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Milton Keynes Dons,Man United,False,True,True
+2014,Second round,,2014-08-26,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,West Brom,Oxford United,True,False,True
+2014,Second round,,2014-08-27,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Aston Villa,Leyton Orient,True,False,True
+2014,Second round,,2014-08-27,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Burton Albion,QPR,False,True,True
+2014,Second round,,2014-08-27,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Stoke,Portsmouth,True,False,True
+2014,Second round,,2014-08-27,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Second_round,Birmingham City,Sunderland,False,True,True
+2014,Third round,,2014-09-23,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Third_round,Arsenal,Southampton,True,True,True
+2014,Third round,,2014-09-23,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Third_round,Sunderland,Stoke,True,True,True
+2014,Third round,,2014-09-23,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Third_round,Liverpool,Middlesbrough,True,False,True
+2014,Third round,,2014-09-23,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Third_round,Swansea,Everton,True,True,True
+2014,Third round,,2014-09-24,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Third_round,Chelsea,Bolton Wanderers,True,False,True
+2014,Third round,,2014-09-24,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Third_round,Crystal Palace,Newcastle,True,True,True
+2014,Third round,,2014-09-24,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Third_round,Man City,Sheffield Wednesday,True,False,True
+2014,Third round,,2014-09-24,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Third_round,Tottenham,Nott'm Forest,True,False,True
+2014,Third round,,2014-09-24,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Third_round,West Brom,Hull,True,True,True
+2014,Fourth round,,2014-10-28,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Fourth_round,Bournemouth,West Brom,False,True,True
+2014,Fourth round,,2014-10-28,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Fourth_round,Shrewsbury Town,Chelsea,False,True,True
+2014,Fourth round,,2014-10-28,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Fourth_round,Liverpool,Swansea,True,True,True
+2014,Fourth round,,2014-10-29,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Fourth_round,Tottenham,Brighton,True,False,True
+2014,Fourth round,,2014-10-29,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Fourth_round,Stoke,Southampton,True,True,True
+2014,Fourth round,,2014-10-29,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Fourth_round,Man City,Newcastle,True,True,True
+2014,Quarter-finals,,2014-12-16,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Quarter-finals,Derby County,Chelsea,False,True,True
+2014,Quarter-finals,,2014-12-16,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Quarter-finals,Sheffield United,Southampton,False,True,True
+2014,Quarter-finals,,2014-12-17,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Quarter-finals,Tottenham,Newcastle,True,True,True
+2014,Quarter-finals,,2014-12-17,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Quarter-finals,Bournemouth,Liverpool,False,True,True
+2014,Semi-finals,First leg,2015-01-20,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Semi-finals,Liverpool,Chelsea,True,True,True
+2014,Semi-finals,First leg,2015-01-21,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Semi-finals,Tottenham,Sheffield United,True,False,True
+2014,Semi-finals,Second leg,2015-01-27,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Semi-finals,Chelsea,Liverpool,True,True,True
+2014,Semi-finals,Second leg,2015-01-28,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Semi-finals,Sheffield United,Tottenham,False,True,True
+2014,Final,,2015-03-01,https://en.wikipedia.org/wiki/2014%E2%80%9315_Football_League_Cup#Final,Chelsea,Tottenham,True,True,False
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Aston Villa,Notts County,True,False,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Crystal Palace,Shrewsbury Town,True,False,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Hartlepool United,Bournemouth,False,True,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Sunderland,Exeter City,True,False,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Bury,Leicester,False,True,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Rotherham United,Norwich,False,True,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Swansea,York City,True,False,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Newcastle,Northampton Town,True,False,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Luton,Stoke,False,True,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Preston North End,Watford,False,True,True
+2015,Second round,,2015-08-25,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,West Brom,Port Vale,True,False,True
+2015,Second round,,2015-08-26,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Second_round,Barnsley,Everton,False,True,True
+2015,Third round,,2015-09-22,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Hull,Swansea,False,True,True
+2015,Third round,,2015-09-22,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Leicester,West Ham,True,True,True
+2015,Third round,,2015-09-22,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Aston Villa,Birmingham City,True,False,True
+2015,Third round,,2015-09-22,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Fulham,Stoke,False,True,True
+2015,Third round,,2015-09-22,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Sunderland,Man City,True,True,True
+2015,Third round,,2015-09-22,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Preston North End,Bournemouth,False,True,True
+2015,Third round,,2015-09-22,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Reading,Everton,False,True,True
+2015,Third round,,2015-09-23,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Norwich,West Brom,True,True,True
+2015,Third round,,2015-09-23,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Tottenham,Arsenal,True,True,True
+2015,Third round,,2015-09-23,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Crystal Palace,Charlton Athletic,True,False,True
+2015,Third round,,2015-09-23,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Newcastle,Sheffield Wednesday,True,False,True
+2015,Third round,,2015-09-23,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Walsall,Chelsea,False,True,True
+2015,Third round,,2015-09-23,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Milton Keynes Dons,Southampton,False,True,True
+2015,Third round,,2015-09-23,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Man United,Ipswich,True,False,True
+2015,Third round,,2015-09-23,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Third_round,Liverpool,Carlisle United,True,False,True
+2015,Fourth round,,2015-10-27,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Fourth_round,Everton,Norwich,True,True,True
+2015,Fourth round,,2015-10-27,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Fourth_round,Sheffield Wednesday,Arsenal,False,True,True
+2015,Fourth round,,2015-10-27,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Fourth_round,Hull,Leicester,False,True,True
+2015,Fourth round,,2015-10-27,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Fourth_round,Stoke,Chelsea,True,True,True
+2015,Fourth round,,2015-10-28,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Fourth_round,Man City,Crystal Palace,True,True,True
+2015,Fourth round,,2015-10-28,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Fourth_round,Liverpool,Bournemouth,True,True,True
+2015,Fourth round,,2015-10-28,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Fourth_round,Southampton,Aston Villa,True,True,True
+2015,Fourth round,,2015-10-28,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Fourth_round,Man United,Middlesbrough,True,False,True
+2015,Quarter-finals,,2015-12-01,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Quarter-finals,Middlesbrough,Everton,False,True,True
+2015,Quarter-finals,,2015-12-01,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Quarter-finals,Stoke,Sheffield Wednesday,True,False,True
+2015,Quarter-finals,,2015-12-01,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Quarter-finals,Man City,Hull,True,False,True
+2015,Quarter-finals,,2015-12-02,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Quarter-finals,Southampton,Liverpool,True,True,True
+2015,Semi-finals,First leg,2016-01-05,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Semi-finals,Stoke,Liverpool,True,True,True
+2015,Semi-finals,First leg,2016-01-06,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Semi-finals,Everton,Man City,True,True,True
+2015,Semi-finals,Second leg,2016-01-26,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Semi-finals,Liverpool,Stoke,True,True,True
+2015,Semi-finals,Second leg,2016-01-27,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Semi-finals,Man City,Everton,True,True,True
+2015,Final,,2016-02-28,https://en.wikipedia.org/wiki/2015%E2%80%9316_Football_League_Cup#Final,Liverpool,Man City,True,True,False
+2016,Second round,,2016-08-23,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Crystal Palace,Blackpool,True,False,True
+2016,Second round,,2016-08-23,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Burton Albion,Liverpool,False,True,True
+2016,Second round,,2016-08-23,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Chelsea,Bristol Rovers,True,False,True
+2016,Second round,,2016-08-23,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Everton,Yeovil Town,True,False,True
+2016,Second round,,2016-08-23,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Exeter City,Hull,False,True,True
+2016,Second round,,2016-08-23,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Northampton Town,West Brom,False,True,True
+2016,Second round,,2016-08-23,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Peterborough United,Swansea,False,True,True
+2016,Second round,,2016-08-23,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Stevenage,Stoke,False,True,True
+2016,Second round,,2016-08-23,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Watford,Gillingham,True,False,True
+2016,Second round,,2016-08-24,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Accrington Stanley,Burnley,False,True,True
+2016,Second round,,2016-08-24,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Fulham,Middlesbrough,False,True,True
+2016,Second round,,2016-08-24,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Morecambe,Bournemouth,False,True,True
+2016,Second round,,2016-08-24,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Second_round,Sunderland,Shrewsbury Town,True,False,True
+2016,Third round,,2016-09-20,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Bournemouth,Preston North End,True,False,True
+2016,Third round,,2016-09-20,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Derby County,Liverpool,False,True,True
+2016,Third round,,2016-09-20,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Everton,Norwich,True,False,True
+2016,Third round,,2016-09-20,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Leicester,Chelsea,True,True,True
+2016,Third round,,2016-09-20,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Nott'm Forest,Arsenal,False,True,True
+2016,Third round,,2016-09-21,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Northampton Town,Man United,False,True,True
+2016,Third round,,2016-09-21,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,QPR,Sunderland,False,True,True
+2016,Third round,,2016-09-21,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Southampton,Crystal Palace,True,True,True
+2016,Third round,,2016-09-21,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Swansea,Man City,True,True,True
+2016,Third round,,2016-09-21,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,West Ham,Accrington Stanley,True,False,True
+2016,Third round,,2016-09-21,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Stoke,Hull,True,True,True
+2016,Third round,,2016-09-21,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Third_round,Tottenham,Gillingham,True,False,True
+2016,Fourth round,,2016-10-25,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Fourth_round,Arsenal,Reading,True,False,True
+2016,Fourth round,,2016-10-25,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Fourth_round,Bristol City,Hull,False,True,True
+2016,Fourth round,,2016-10-25,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Fourth_round,Liverpool,Tottenham,True,True,True
+2016,Fourth round,,2016-10-26,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Fourth_round,Southampton,Sunderland,True,True,True
+2016,Fourth round,,2016-10-26,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Fourth_round,West Ham,Chelsea,True,True,True
+2016,Fourth round,,2016-10-26,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Fourth_round,Man United,Man City,True,True,True
+2016,Quarter-finals,,2016-11-29,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Quarter-finals,Hull,Newcastle,True,False,True
+2016,Quarter-finals,,2016-11-29,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Quarter-finals,Liverpool,Leeds,True,False,True
+2016,Quarter-finals,,2016-11-30,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Quarter-finals,Arsenal,Southampton,True,True,True
+2016,Quarter-finals,,2016-11-30,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Quarter-finals,Man United,West Ham,True,True,True
+2016,Semi-finals,First leg,2017-01-10,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Semi-finals,Man United,Hull,True,True,True
+2016,Semi-finals,First leg,2017-01-11,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Semi-finals,Southampton,Liverpool,True,True,True
+2016,Semi-finals,Second leg,2017-01-25,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Semi-finals,Liverpool,Southampton,True,True,True
+2016,Semi-finals,Second leg,2017-01-26,https://en.wikipedia.org/wiki/2016%E2%80%9317_EFL_Cup#Semi-finals,Hull,Man United,True,True,True
+2016,Final,,2017-02-26,https://en.wikipedia.org/wiki/2017_EFL_Cup_final,Man United,Southampton,True,True,False
+2017,Second round,,2017-08-22,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Accrington Stanley,West Brom,False,True,True
+2017,Second round,,2017-08-22,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Sheffield United,Leicester,False,True,True
+2017,Second round,,2017-08-23,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Blackburn Rovers,Burnley,False,True,True
+2017,Second round,,2017-08-23,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Huddersfield,Rotherham United,True,False,True
+2017,Second round,,2017-08-23,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Newcastle,Nott'm Forest,True,False,True
+2017,Second round,,2017-08-23,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Stoke,Rochdale,True,False,True
+2017,Second round,,2017-08-22,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Birmingham,Bournemouth,False,True,True
+2017,Second round,,2017-08-22,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Brighton,Barnet,True,False,True
+2017,Second round,,2017-08-22,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Crystal Palace,Ipswich,True,False,True
+2017,Second round,,2017-08-22,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Milton Keynes Dons,Swansea,False,True,True
+2017,Second round,,2017-08-22,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Watford,Bristol City,True,False,True
+2017,Second round,,2017-08-23,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Cheltenham Town,West Ham,False,True,True
+2017,Second round,,2017-08-23,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Second_round,Southampton,Wolves,True,False,True
+2017,Third round,,2017-09-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Bournemouth,Brighton,True,True,True
+2017,Third round,,2017-09-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Bristol City,Stoke,False,True,True
+2017,Third round,,2017-09-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Burnley,Leeds,True,False,True
+2017,Third round,,2017-09-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Crystal Palace,Huddersfield,True,True,True
+2017,Third round,,2017-09-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Leicester,Liverpool,True,True,True
+2017,Third round,,2017-09-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Reading,Swansea,False,True,True
+2017,Third round,,2017-09-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Tottenham,Barnsley,True,False,True
+2017,Third round,,2017-09-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,West Ham,Bolton Wanderers,True,False,True
+2017,Third round,,2017-09-20,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Arsenal,Doncaster Rovers,True,False,True
+2017,Third round,,2017-09-20,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Chelsea,Nott'm Forest,True,False,True
+2017,Third round,,2017-09-20,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Everton,Sunderland,True,False,True
+2017,Third round,,2017-09-20,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,Man United,Burton Albion,True,False,True
+2017,Third round,,2017-09-20,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Third_round,West Brom,Man City,True,True,True
+2017,Fourth round,,2017-10-24,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Fourth_round,Arsenal,Norwich,True,False,True
+2017,Fourth round,,2017-10-24,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Fourth_round,Bournemouth,Middlesbrough,True,False,True
+2017,Fourth round,,2017-10-24,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Fourth_round,Bristol City,Crystal Palace,False,True,True
+2017,Fourth round,,2017-10-24,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Fourth_round,Leicester,Leeds,True,False,True
+2017,Fourth round,,2017-10-24,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Fourth_round,Man City,Wolves,True,False,True
+2017,Fourth round,,2017-10-24,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Fourth_round,Swansea,Man United,True,True,True
+2017,Fourth round,,2017-10-25,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Fourth_round,Chelsea,Everton,True,True,True
+2017,Fourth round,,2017-10-25,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Fourth_round,Tottenham,West Ham,True,True,True
+2017,Quarter-finals,,2017-12-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Quarter-finals,Arsenal,West Ham,True,True,True
+2017,Quarter-finals,,2017-12-19,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Quarter-finals,Leicester,Man City,True,True,True
+2017,Quarter-finals,,2017-12-20,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Quarter-finals,Bristol City,Man United,False,True,True
+2017,Quarter-finals,,2017-12-20,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Quarter-finals,Chelsea,Bournemouth,True,True,True
+2017,Semi-finals,First leg,2018-01-09,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Semi-finals,Man City,Bristol City,True,False,True
+2017,Semi-finals,First leg,2018-01-10,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Semi-finals,Chelsea,Arsenal,True,True,True
+2017,Semi-finals,Second leg,2018-01-23,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Semi-finals,Bristol City,Man City,False,True,True
+2017,Semi-finals,Second leg,2018-01-24,https://en.wikipedia.org/wiki/2017%E2%80%9318_EFL_Cup#Semi-finals,Arsenal,Chelsea,True,True,True
+2017,Final,,2018-02-25,https://en.wikipedia.org/wiki/2018_EFL_Cup_final,Arsenal,Man City,True,True,False
+2018,Second round,,2018-08-28,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Leicester,Fleetwood Town,True,False,True
+2018,Second round,,2018-08-28,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Sheffield Wednesday,Wolves,False,True,True
+2018,Second round,,2018-08-28,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Stoke,Huddersfield,False,True,True
+2018,Second round,,2018-08-29,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Everton,Rotherham United,True,False,True
+2018,Second round,,2018-08-29,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Nott'm Forest,Newcastle,False,True,True
+2018,Second round,,2018-08-28,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Brighton,Southampton,True,True,True
+2018,Second round,,2018-08-28,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,AFC Wimbledon,West Ham,False,True,True
+2018,Second round,,2018-08-28,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Fulham,Exeter City,True,False,True
+2018,Second round,,2018-08-28,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Cardiff,Norwich,True,False,True
+2018,Second round,,2018-08-28,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Swansea,Crystal Palace,False,True,True
+2018,Second round,,2018-08-28,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Bournemouth,Milton Keynes Dons,True,False,True
+2018,Second round,,2018-08-29,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Second_round,Reading,Watford,False,True,True
+2018,Third round,,2018-09-25,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,West Brom,Crystal Palace,False,True,True
+2018,Third round,,2018-09-25,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Burton Albion,Burnley,False,True,True
+2018,Third round,,2018-09-25,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Oxford United,Man City,False,True,True
+2018,Third round,,2018-09-25,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Millwall,Fulham,False,True,True
+2018,Third round,,2018-09-25,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Bournemouth,Blackburn Rovers,True,False,True
+2018,Third round,,2018-09-25,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Wolves,Leicester,True,True,True
+2018,Third round,,2018-09-25,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Man United,Derby County,True,False,True
+2018,Third round,,2018-09-26,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Arsenal,Brentford,True,False,True
+2018,Third round,,2018-09-26,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Liverpool,Chelsea,True,True,True
+2018,Third round,,2018-09-26,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Tottenham,Watford,True,True,True
+2018,Third round,,2018-09-26,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,West Ham,Macclesfield Town,True,False,True
+2018,Third round,,2018-10-02,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Third_round,Everton,Southampton,True,True,True
+2018,Fourth round,,2018-10-30,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Fourth_round,Bournemouth,Norwich,True,False,True
+2018,Fourth round,,2018-10-31,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Fourth_round,Arsenal,Blackpool,True,False,True
+2018,Fourth round,,2018-10-31,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Fourth_round,Chelsea,Derby County,True,False,True
+2018,Fourth round,,2018-10-31,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Fourth_round,West Ham,Tottenham,True,True,True
+2018,Fourth round,,2018-10-31,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Fourth_round,Middlesbrough,Crystal Palace,False,True,True
+2018,Fourth round,,2018-11-01,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Fourth_round,Man City,Fulham,True,True,True
+2018,Fourth round,,2018-11-27,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Fourth_round,Leicester,Southampton,True,True,True
+2018,Quarter-finals,,2018-12-18,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Quarter-finals,Leicester,Man City,True,True,True
+2018,Quarter-finals,,2018-12-19,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Quarter-finals,Arsenal,Tottenham,True,True,True
+2018,Quarter-finals,,2018-12-19,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Quarter-finals,Chelsea,Bournemouth,True,True,True
+2018,Semi-finals,First leg,2019-01-08,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Semi-finals,Tottenham,Chelsea,True,True,True
+2018,Semi-finals,First leg,2019-01-09,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Semi-finals,Man City,Burton Albion,True,False,True
+2018,Semi-finals,Second leg,2019-01-23,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Semi-finals,Burton Albion,Man City,False,True,True
+2018,Semi-finals,Second leg,2019-01-24,https://en.wikipedia.org/wiki/2018%E2%80%9319_EFL_Cup#Semi-finals,Chelsea,Tottenham,True,True,True
+2018,Final,,2019-02-24,https://en.wikipedia.org/wiki/2019_EFL_Cup_final,Chelsea,Man City,True,True,False
+2019,Second round,,2019-08-27,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Crewe Alexandra,Aston Villa,False,True,True
+2019,Second round,,2019-08-27,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Sheffield United,Blackburn Rovers,True,False,True
+2019,Second round,,2019-08-28,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Burnley,Sunderland,True,False,True
+2019,Second round,,2019-08-28,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Lincoln City,Everton,False,True,True
+2019,Second round,,2019-08-28,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Newcastle,Leicester,True,True,True
+2019,Second round,,2019-08-27,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Bristol Rovers,Brighton,False,True,True
+2019,Second round,,2019-08-27,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Crawley Town,Norwich,False,True,True
+2019,Second round,,2019-08-27,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Crystal Palace,Colchester United,True,False,True
+2019,Second round,,2019-08-27,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Fulham,Southampton,False,True,True
+2019,Second round,,2019-08-27,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Newport County,West Ham,False,True,True
+2019,Second round,,2019-08-27,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Watford,Coventry,True,False,True
+2019,Second round,,2019-08-28,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Second_round,Bournemouth,Forest Green Rovers,True,False,True
+2019,Third round,,2019-09-24,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Arsenal,Nott'm Forest,True,False,True
+2019,Third round,,2019-09-24,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Colchester United,Tottenham,False,True,True
+2019,Third round,,2019-09-24,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Luton,Leicester,False,True,True
+2019,Third round,,2019-09-24,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Portsmouth,Southampton,False,True,True
+2019,Third round,,2019-09-24,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Preston North End,Man City,False,True,True
+2019,Third round,,2019-09-24,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Sheffield Wednesday,Everton,False,True,True
+2019,Third round,,2019-09-24,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Watford,Swansea,True,False,True
+2019,Third round,,2019-09-25,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Brighton,Aston Villa,True,True,True
+2019,Third round,,2019-09-25,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Burton Albion,Bournemouth,False,True,True
+2019,Third round,,2019-09-25,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Chelsea,Grimsby Town,True,False,True
+2019,Third round,,2019-09-25,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Milton Keynes Dons,Liverpool,False,True,True
+2019,Third round,,2019-09-25,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Oxford United,West Ham,False,True,True
+2019,Third round,,2019-09-25,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Sheffield United,Sunderland,True,False,True
+2019,Third round,,2019-09-25,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Wolves,Reading,True,False,True
+2019,Third round,,2019-09-25,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Third_round,Man United,Rochdale,True,False,True
+2019,Fourth round,,2019-10-29,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Fourth_round,Burton Albion,Leicester,False,True,True
+2019,Fourth round,,2019-10-29,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Fourth_round,Everton,Watford,True,True,True
+2019,Fourth round,,2019-10-29,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Fourth_round,Man City,Southampton,True,True,True
+2019,Fourth round,,2019-10-30,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Fourth_round,Liverpool,Arsenal,True,True,True
+2019,Fourth round,,2019-10-30,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Fourth_round,Aston Villa,Wolves,True,True,True
+2019,Fourth round,,2019-10-30,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Fourth_round,Chelsea,Man United,True,True,True
+2019,Quarter-finals,,2019-12-17,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Quarter-finals,Aston Villa,Liverpool,True,True,True
+2019,Quarter-finals,,2019-12-18,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Quarter-finals,Everton,Leicester,True,True,True
+2019,Quarter-finals,,2019-12-18,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Quarter-finals,Oxford United,Man City,False,True,True
+2019,Quarter-finals,,2019-12-18,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Quarter-finals,Man United,Colchester United,True,False,True
+2019,Semi-finals,,2020-01-07,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Semi-finals,Man United,Man City,True,True,True
+2019,Semi-finals,,2020-01-29,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Semi-finals,Man City,Man United,True,True,True
+2019,Semi-finals,,2020-01-08,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Semi-finals,Leicester,Aston Villa,True,True,True
+2019,Semi-finals,,2020-01-28,https://en.wikipedia.org/wiki/2019%E2%80%9320_EFL_Cup#Semi-finals,Aston Villa,Leicester,True,True,True
+2019,Final,,2020-03-01,https://en.wikipedia.org/wiki/2020_EFL_Cup_final,Aston Villa,Man City,True,True,False
+2020,Second round,,2020-09-15,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Newcastle,Blackburn Rovers,True,False,True
+2020,Second round,,2020-09-15,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Burton Albion,Aston Villa,False,True,True
+2020,Second round,,2020-09-16,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,West Brom,Harrogate Town,True,False,True
+2020,Second round,,2020-09-16,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Leeds,Hull,True,False,True
+2020,Second round,,2020-09-16,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Everton,Salford City,True,False,True
+2020,Second round,,2020-09-17,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Burnley,Sheffield United,True,True,True
+2020,Second round,,2020-09-17,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Wolves,Stoke,True,False,True
+2020,Second round,,2020-09-16,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Southampton,Brentford,True,False,True
+2020,Second round,,2020-09-15,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,West Ham,Charlton Athletic,True,False,True
+2020,Second round,,2020-09-15,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Bournemouth,Crystal Palace,False,True,True
+2020,Second round,,2020-09-16,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Ipswich,Fulham,False,True,True
+2020,Second round,,2020-09-17,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Second_round,Brighton,Portsmouth,True,False,True
+2020,Third round,,2020-09-22,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,West Brom,Brentford,True,False,True
+2020,Third round,,2020-09-22,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,West Ham,Hull,True,False,True
+2020,Third round,,2020-09-22,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Luton,Man United,False,True,True
+2020,Third round,,2020-09-23,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Millwall,Burnley,False,True,True
+2020,Third round,,2020-09-23,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Preston North End,Brighton,False,True,True
+2020,Third round,,2020-09-23,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Fulham,Sheffield Wednesday,True,False,True
+2020,Third round,,2020-09-23,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Chelsea,Barnsley,True,False,True
+2020,Third round,,2020-09-23,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Fleetwood Town,Everton,False,True,True
+2020,Third round,,2020-09-23,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Leicester,Arsenal,True,True,True
+2020,Third round,,2020-09-23,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Morecambe,Newcastle,False,True,True
+2020,Third round,,2020-09-24,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Bristol City,Aston Villa,False,True,True
+2020,Third round,,2020-09-24,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Lincoln City,Liverpool,False,True,True
+2020,Third round,,2020-09-24,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Third_round,Man City,Bournemouth,True,False,True
+2020,Fourth round,,2020-09-29,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Fourth_round,Tottenham,Chelsea,True,True,True
+2020,Fourth round,,2020-09-30,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Fourth_round,Newport County,Newcastle,False,True,True
+2020,Fourth round,,2020-09-30,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Fourth_round,Burnley,Man City,True,True,True
+2020,Fourth round,,2020-09-30,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Fourth_round,Brighton,Man United,True,True,True
+2020,Fourth round,,2020-09-30,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Fourth_round,Everton,West Ham,True,True,True
+2020,Fourth round,,2020-10-01,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Fourth_round,Brentford,Fulham,False,True,True
+2020,Fourth round,,2020-10-01,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Fourth_round,Aston Villa,Stoke,True,False,True
+2020,Fourth round,,2020-10-01,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Fourth_round,Liverpool,Arsenal,True,True,True
+2020,Quarter-finals,,2020-12-22,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Quarter-finals,Brentford,Newcastle,False,True,True
+2020,Quarter-finals,,2020-12-22,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Quarter-finals,Arsenal,Man City,True,True,True
+2020,Quarter-finals,,2020-12-23,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Quarter-finals,Stoke,Tottenham,False,True,True
+2020,Quarter-finals,,2020-12-23,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Quarter-finals,Everton,Man United,True,True,True
+2020,Semi-finals,,2021-01-05,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Semi-finals,Tottenham,Brentford,True,False,True
+2020,Semi-finals,,2021-01-06,https://en.wikipedia.org/wiki/2020%E2%80%9321_EFL_Cup#Semi-finals,Man United,Man City,True,True,True
+2020,Final,,2021-04-25,https://en.wikipedia.org/wiki/2021_EFL_Cup_final,Man City,Tottenham,True,True,False
+2021,Second round,,2021-08-24,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Huddersfield,Everton,False,True,True
+2021,Second round,,2021-08-24,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Nott'm Forest,Wolves,False,True,True
+2021,Second round,,2021-08-24,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Leeds,Crewe Alexandra,True,False,True
+2021,Second round,,2021-08-24,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Barrow,Aston Villa,False,True,True
+2021,Second round,,2021-08-25,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Newcastle,Burnley,True,True,True
+2021,Second round,,2021-08-24,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Brentford,Forest Green Rovers,True,False,True
+2021,Second round,,2021-08-24,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Norwich,Bournemouth,True,False,True
+2021,Second round,,2021-08-24,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Cardiff,Brighton,False,True,True
+2021,Second round,,2021-08-24,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Watford,Crystal Palace,True,True,True
+2021,Second round,,2021-08-25,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,West Brom,Arsenal,False,True,True
+2021,Second round,,2021-08-25,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Second_round,Newport County,Southampton,False,True,True
+2021,Third round,,2021-09-21,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Burnley,Rochdale,True,False,True
+2021,Third round,,2021-09-21,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Fulham,Leeds,False,True,True
+2021,Third round,,2021-09-21,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Man City,Wycombe Wanderers,True,False,True
+2021,Third round,,2021-09-21,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Norwich,Liverpool,True,True,True
+2021,Third round,,2021-09-21,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,QPR,Everton,False,True,True
+2021,Third round,,2021-09-21,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Sheffield United,Southampton,False,True,True
+2021,Third round,,2021-09-21,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Watford,Stoke,True,False,True
+2021,Third round,,2021-09-21,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Brentford,Oldham Athletic,True,False,True
+2021,Third round,,2021-09-22,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Brighton,Swansea,True,False,True
+2021,Third round,,2021-09-22,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Arsenal,AFC Wimbledon,True,False,True
+2021,Third round,,2021-09-22,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Chelsea,Aston Villa,True,True,True
+2021,Third round,,2021-09-22,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Man United,West Ham,True,True,True
+2021,Third round,,2021-09-22,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Millwall,Leicester,False,True,True
+2021,Third round,,2021-09-22,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Third_round,Wolves,Tottenham,True,True,True
+2021,Fourth round,,2021-10-26,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Fourth_round,Chelsea,Southampton,True,True,True
+2021,Fourth round,,2021-10-26,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Fourth_round,Arsenal,Leeds,True,True,True
+2021,Fourth round,,2021-10-27,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Fourth_round,Stoke,Brentford,False,True,True
+2021,Fourth round,,2021-10-27,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Fourth_round,West Ham,Man City,True,True,True
+2021,Fourth round,,2021-10-27,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Fourth_round,Leicester,Brighton,True,True,True
+2021,Fourth round,,2021-10-27,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Fourth_round,Burnley,Tottenham,True,True,True
+2021,Fourth round,,2021-10-27,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Fourth_round,Preston North End,Liverpool,False,True,True
+2021,Quarter-finals,,2021-12-21,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Quarter-finals,Arsenal,Sunderland,True,False,True
+2021,Quarter-finals,,2021-12-22,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Quarter-finals,Brentford,Chelsea,True,True,True
+2021,Quarter-finals,,2021-12-22,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Quarter-finals,Liverpool,Leicester,True,True,True
+2021,Quarter-finals,,2021-12-22,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Quarter-finals,Tottenham,West Ham,True,True,True
+2021,Semi-finals,,2022-01-05,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Semi-finals,Chelsea,Tottenham,True,True,True
+2021,Semi-finals,,2022-01-12,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Semi-finals,Tottenham,Chelsea,True,True,True
+2021,Semi-finals,,2022-01-13,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Semi-finals,Liverpool,Arsenal,True,True,True
+2021,Semi-finals,,2022-01-20,https://en.wikipedia.org/wiki/2021%E2%80%9322_EFL_Cup#Semi-finals,Arsenal,Liverpool,True,True,True
+2021,Final,,2022-02-27,https://en.wikipedia.org/wiki/2022_EFL_Cup_final,Chelsea,Liverpool,True,True,False
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Bolton Wanderers,Aston Villa,False,True,True
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Fleetwood Town,Everton,False,True,True
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Grimsby Town,Nott'm Forest,False,True,True
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Stockport County,Leicester,False,True,True
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Wolves,Preston North End,True,False,True
+2022,Second round,,2022-08-24,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Leeds,Barnsley,True,False,True
+2022,Second round,,2022-08-24,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Tranmere Rovers,Newcastle,False,True,True
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Cambridge United,Southampton,False,True,True
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Colchester United,Brentford,False,True,True
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Crawley Town,Fulham,False,True,True
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Norwich,Bournemouth,False,True,True
+2022,Second round,,2022-08-23,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Oxford United,Crystal Palace,False,True,True
+2022,Second round,,2022-08-24,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Second_round,Forest Green Rovers,Brighton,False,True,True
+2022,Third round,,2022-11-08,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Leicester,Newport County,True,False,True
+2022,Third round,,2022-11-08,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Bournemouth,Everton,True,True,True
+2022,Third round,,2022-11-08,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Brentford,Gillingham,True,False,True
+2022,Third round,,2022-11-09,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,West Ham,Blackburn Rovers,True,False,True
+2022,Third round,,2022-11-09,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Nott'm Forest,Tottenham,True,True,True
+2022,Third round,,2022-11-09,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Newcastle,Crystal Palace,True,True,True
+2022,Third round,,2022-11-09,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Southampton,Sheffield Wednesday,True,False,True
+2022,Third round,,2022-11-09,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Arsenal,Brighton,True,True,True
+2022,Third round,,2022-11-09,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Wolves,Leeds,True,True,True
+2022,Third round,,2022-11-09,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Liverpool,Derby County,True,False,True
+2022,Third round,,2022-11-09,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Man City,Chelsea,True,True,True
+2022,Third round,,2022-11-10,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Third_round,Man United,Aston Villa,True,True,True
+2022,Fourth round,,2022-12-20,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Fourth_round,Milton Keynes Dons,Leicester,False,True,True
+2022,Fourth round,,2022-12-20,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Fourth_round,Wolves,Gillingham,True,False,True
+2022,Fourth round,,2022-12-20,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Fourth_round,Southampton,Lincoln City,True,False,True
+2022,Fourth round,,2022-12-20,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Fourth_round,Newcastle,Bournemouth,True,True,True
+2022,Fourth round,,2022-12-21,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Fourth_round,Blackburn Rovers,Nott'm Forest,False,True,True
+2022,Fourth round,,2022-12-21,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Fourth_round,Charlton Athletic,Brighton,False,True,True
+2022,Fourth round,,2022-12-21,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Fourth_round,Man United,Burnley,True,False,True
+2022,Fourth round,,2022-12-22,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Fourth_round,Man City,Liverpool,True,True,True
+2022,Quarter-finals,,2023-01-10,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Quarter-finals,Man United,Charlton Athletic,True,False,True
+2022,Quarter-finals,,2023-01-10,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Quarter-finals,Newcastle,Leicester,True,True,True
+2022,Quarter-finals,,2023-01-11,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Quarter-finals,Nott'm Forest,Wolves,True,True,True
+2022,Quarter-finals,,2023-01-11,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Quarter-finals,Southampton,Man City,True,True,True
+2022,Semi-finals,,2023-01-25,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Semi-finals,Nott'm Forest,Man United,True,True,True
+2022,Semi-finals,,2023-02-01,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Semi-finals,Man United,Nott'm Forest,True,True,True
+2022,Semi-finals,,2023-01-24,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Semi-finals,Southampton,Newcastle,True,True,True
+2022,Semi-finals,,2023-01-31,https://en.wikipedia.org/wiki/2022%E2%80%9323_EFL_Cup#Semi-finals,Newcastle,Southampton,True,True,True
+2022,Final,,2023-02-26,https://en.wikipedia.org/wiki/2023_EFL_Cup_final,Man United,Newcastle,True,True,False
+2023,Second round,,2023-08-29,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Wolves,Blackpool,True,False,True
+2023,Second round,,2023-08-30,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Doncaster Rovers,Everton,False,True,True
+2023,Second round,,2023-08-30,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Nott'm Forest,Burnley,True,True,True
+2023,Second round,,2023-08-30,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Sheffield United,Lincoln City,True,False,True
+2023,Second round,,2023-08-29,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Fulham,Tottenham,True,True,True
+2023,Second round,,2023-08-29,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Luton,Gillingham,True,False,True
+2023,Second round,,2023-08-29,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Newport County,Brentford,False,True,True
+2023,Second round,,2023-08-29,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Plymouth Argyle,Crystal Palace,False,True,True
+2023,Second round,,2023-08-29,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Swansea,Bournemouth,False,True,True
+2023,Second round,,2023-08-30,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Second_round,Chelsea,AFC Wimbledon,True,False,True
+2023,Third round,,2023-09-26,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Exeter City,Luton,False,True,True
+2023,Third round,,2023-09-26,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Ipswich,Wolves,False,True,True
+2023,Third round,,2023-09-26,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Salford City,Burnley,False,True,True
+2023,Third round,,2023-09-26,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Man United,Crystal Palace,True,True,True
+2023,Third round,,2023-09-27,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Aston Villa,Everton,True,True,True
+2023,Third round,,2023-09-27,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Bournemouth,Stoke,True,False,True
+2023,Third round,,2023-09-27,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Brentford,Arsenal,True,True,True
+2023,Third round,,2023-09-27,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Chelsea,Brighton,True,True,True
+2023,Third round,,2023-09-27,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Fulham,Norwich,True,False,True
+2023,Third round,,2023-09-27,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Lincoln City,West Ham,False,True,True
+2023,Third round,,2023-09-27,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Liverpool,Leicester,True,False,True
+2023,Third round,,2023-09-27,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Third_round,Newcastle,Man City,True,True,True
+2023,Fourth round,,2023-11-01,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Fourth_round,West Ham,Arsenal,True,True,True
+2023,Fourth round,,2023-11-01,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Fourth_round,Everton,Burnley,True,True,True
+2023,Fourth round,,2023-11-01,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Fourth_round,Chelsea,Blackburn Rovers,True,False,True
+2023,Fourth round,,2023-11-01,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Fourth_round,Ipswich,Fulham,False,True,True
+2023,Fourth round,,2023-11-01,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Fourth_round,Bournemouth,Liverpool,True,True,True
+2023,Fourth round,,2023-11-01,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Fourth_round,Man United,Newcastle,True,True,True
+2023,Quarter-finals,,2023-12-19,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Quarter-finals,Everton,Fulham,True,True,True
+2023,Quarter-finals,,2023-12-19,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Quarter-finals,Chelsea,Newcastle,True,True,True
+2023,Quarter-finals,,2023-12-20,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Quarter-finals,Liverpool,West Ham,True,True,True
+2023,Semi-finals,,2024-01-09,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Semi-finals,Middlesbrough,Chelsea,False,True,True
+2023,Semi-finals,,2024-01-23,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Semi-finals,Chelsea,Middlesbrough,True,False,True
+2023,Semi-finals,,2024-01-10,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Semi-finals,Liverpool,Fulham,True,True,True
+2023,Semi-finals,,2024-01-24,https://en.wikipedia.org/wiki/2023%E2%80%9324_EFL_Cup#Semi-finals,Fulham,Liverpool,True,True,True
+2023,Final,,2024-02-25,https://en.wikipedia.org/wiki/2024_EFL_Cup_final,Chelsea,Liverpool,True,True,False
+2024,Second round,,2024-08-27,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,Everton,Doncaster Rovers,True,False,True
+2024,Second round,,2024-08-27,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,Leicester,Tranmere Rovers,True,False,True
+2024,Second round,,2024-08-28,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,Wolves,Burnley,True,False,True
+2024,Second round,,2024-08-28,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,Nott'm Forest,Newcastle,True,True,True
+2024,Second round,,2024-08-27,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,Brighton,Crawley Town,True,False,True
+2024,Second round,,2024-08-27,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,Birmingham City,Fulham,False,True,True
+2024,Second round,,2024-08-27,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,Crystal Palace,Norwich,True,False,True
+2024,Second round,,2024-08-28,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,AFC Wimbledon,Ipswich,False,True,True
+2024,Second round,,2024-08-28,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,Cardiff,Southampton,False,True,True
+2024,Second round,,2024-08-28,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,Colchester United,Brentford,False,True,True
+2024,Second round,,2024-08-28,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Second_round,West Ham,Bournemouth,True,True,True
+2024,Third round,,2024-09-17,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Brentford,Leyton Orient,True,False,True
+2024,Third round,,2024-09-17,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Everton,Southampton,True,True,True
+2024,Third round,,2024-09-17,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Preston North End,Fulham,False,True,True
+2024,Third round,,2024-09-17,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,QPR,Crystal Palace,False,True,True
+2024,Third round,,2024-09-17,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Man United,Barnsley,True,False,True
+2024,Third round,,2024-09-18,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Brighton,Wolves,True,True,True
+2024,Third round,,2024-09-18,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Coventry,Tottenham,False,True,True
+2024,Third round,,2024-09-24,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Chelsea,Barrow,True,False,True
+2024,Third round,,2024-09-24,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Man City,Watford,True,False,True
+2024,Third round,,2024-09-24,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Walsall,Leicester,False,True,True
+2024,Third round,,2024-09-24,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Wycombe Wanderers,Aston Villa,False,True,True
+2024,Third round,,2024-09-25,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Arsenal,Bolton Wanderers,True,False,True
+2024,Third round,,2024-09-25,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Liverpool,West Ham,True,True,True
+2024,Third round,,2024-10-01,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Third_round,Newcastle,AFC Wimbledon,True,False,True
+2024,Fourth round,,2024-10-29,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Fourth_round,Southampton,Stoke,True,False,True
+2024,Fourth round,,2024-10-29,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Fourth_round,Brentford,Sheffield Wednesday,True,False,True
+2024,Fourth round,,2024-10-30,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Fourth_round,Brighton,Liverpool,True,True,True
+2024,Fourth round,,2024-10-30,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Fourth_round,Aston Villa,Crystal Palace,True,True,True
+2024,Fourth round,,2024-10-30,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Fourth_round,Man United,Leicester,True,True,True
+2024,Fourth round,,2024-10-30,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Fourth_round,Newcastle,Chelsea,True,True,True
+2024,Fourth round,,2024-10-30,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Fourth_round,Preston North End,Arsenal,False,True,True
+2024,Fourth round,,2024-10-30,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Fourth_round,Tottenham,Man City,True,True,True
+2024,Quarter-finals,,2024-12-18,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Quarter-finals,Arsenal,Crystal Palace,True,True,True
+2024,Quarter-finals,,2024-12-18,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Quarter-finals,Newcastle,Brentford,True,True,True
+2024,Quarter-finals,,2024-12-18,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Quarter-finals,Southampton,Liverpool,True,True,True
+2024,Quarter-finals,,2024-12-19,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Quarter-finals,Tottenham,Man United,True,True,True
+2024,Semi-finals,,2025-01-07,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Semi-finals,Arsenal,Newcastle,True,True,True
+2024,Semi-finals,,2025-02-05,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Semi-finals,Newcastle,Arsenal,True,True,True
+2024,Semi-finals,,2025-01-08,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Semi-finals,Tottenham,Liverpool,True,True,True
+2024,Semi-finals,,2025-02-06,https://en.wikipedia.org/wiki/2024%E2%80%9325_EFL_Cup#Semi-finals,Liverpool,Tottenham,True,True,True
+2024,Final,,2025-03-16,https://en.wikipedia.org/wiki/2025_EFL_Cup_final,Liverpool,Newcastle,True,True,False
+2025,Second round,,2025-08-26,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Second_round,Burnley,Derby County,True,False,True
+2025,Second round,,2025-08-26,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Second_round,Sunderland,Huddersfield,True,False,True
+2025,Second round,,2025-08-26,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Second_round,Sheffield Wednesday,Leeds,False,True,True
+2025,Second round,,2025-08-27,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Second_round,Everton,Mansfield Town,True,False,True
+2025,Second round,,2025-08-27,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Second_round,Grimsby Town,Man United,False,True,True
+2025,Second round,,2025-08-26,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Second_round,Wolves,West Ham,True,True,True
+2025,Second round,,2025-08-26,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Second_round,Bournemouth,Brentford,True,True,True
+2025,Second round,,2025-08-27,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Second_round,Fulham,Bristol City,True,False,True
+2025,Second round,,2025-08-27,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Second_round,Oxford United,Brighton,False,True,True
+2025,Third round,,2025-09-16,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Brentford,Aston Villa,True,True,True
+2025,Third round,,2025-09-16,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Crystal Palace,Millwall,True,False,True
+2025,Third round,,2025-09-17,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Swansea,Nott'm Forest,False,True,True
+2025,Third round,,2025-09-23,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Barnsley,Brighton,False,True,True
+2025,Third round,,2025-09-23,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Burnley,Cardiff,True,False,True
+2025,Third round,,2025-09-23,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Fulham,Cambridge United,True,False,True
+2025,Third round,,2025-09-23,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Lincoln City,Chelsea,False,True,True
+2025,Third round,,2025-09-23,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Wolves,Everton,True,True,True
+2025,Third round,,2025-09-23,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Liverpool,Southampton,True,False,True
+2025,Third round,,2025-09-24,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Huddersfield,Man City,False,True,True
+2025,Third round,,2025-09-24,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Newcastle,Bradford City,True,False,True
+2025,Third round,,2025-09-24,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Tottenham,Doncaster Rovers,True,False,True
+2025,Third round,,2025-09-24,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Third_round,Port Vale,Arsenal,False,True,True
+2025,Fourth round,,2025-10-28,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Fourth_round,Grimsby Town,Brentford,False,True,True
+2025,Fourth round,,2025-10-28,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Fourth_round,Wycombe Wanderers,Fulham,False,True,True
+2025,Fourth round,,2025-10-29,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Fourth_round,Arsenal,Brighton,True,True,True
+2025,Fourth round,,2025-10-29,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Fourth_round,Liverpool,Crystal Palace,True,True,True
+2025,Fourth round,,2025-10-29,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Fourth_round,Swansea,Man City,False,True,True
+2025,Fourth round,,2025-10-29,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Fourth_round,Wolves,Chelsea,True,True,True
+2025,Fourth round,,2025-10-29,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Fourth_round,Newcastle,Tottenham,True,True,True
+2025,Quarter-finals,,2025-12-16,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Quarter-finals,Cardiff,Chelsea,False,True,True
+2025,Quarter-finals,,2025-12-17,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Quarter-finals,Man City,Brentford,True,True,True
+2025,Quarter-finals,,2025-12-17,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Quarter-finals,Newcastle,Fulham,True,True,True
+2025,Quarter-finals,,2025-12-23,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Quarter-finals,Arsenal,Crystal Palace,True,True,True
+2025,Semi-finals,,2026-01-13,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Semi-finals,Newcastle,Man City,True,True,True
+2025,Semi-finals,,2026-02-04,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Semi-finals,Man City,Newcastle,True,True,True
+2025,Semi-finals,,2026-01-14,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Semi-finals,Chelsea,Arsenal,True,True,True
+2025,Semi-finals,,2026-02-03,https://en.wikipedia.org/wiki/2025%E2%80%9326_EFL_Cup#Semi-finals,Arsenal,Chelsea,True,True,True
+2025,Final,,2026-03-22,https://en.wikipedia.org/wiki/2026_EFL_Cup_final,Arsenal,Man City,True,True,False

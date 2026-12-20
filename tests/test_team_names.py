@@ -20,4 +20,4 @@ def test_mapping_file_is_consistent():
     df = pd.read_csv(C.TEAM_NAMES_FILE)
     assert not df["alias"].duplicated().any()
     assert set(df["canonical"]) <= set(df["alias"]), "every canonical name must also map to itself"
-    assert len(canonical_names()) == 46 and len(load_mapping()) == 55
+    assert len(canonical_names()) == 46 and len(load_mapping()) == 83  # 55 + the 28 Transfermarkt spellings added 2026-12-20

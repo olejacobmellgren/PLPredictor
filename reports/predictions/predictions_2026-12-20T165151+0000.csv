@@ -1,0 +1,2 @@
+predicted_at_utc,match_id,mode,p_home,p_draw,p_away,data_cutoff,model_trained_at,confidence
+2026-12-20T16:51:51+00:00,2026|Chelsea|Aston Villa,early,0.38775769875126687,0.2628421341045202,0.34940016714421285,2026-12-19,2026-12-20T13:31:14+00:00,full

@@ -117,3 +117,24 @@ STALE_HOURS = {"results": 36, "team_news": 48, "lineups": 24, "predictions": 36}
 UPCOMING_REFRESH_S = 60
 UPDATE_LOCK = ROOT / "data" / "cache" / "update.lock"
 FOOTBALL_DATA_FIXTURES = "https://www.football-data.co.uk/fixtures.csv"   # upcoming-round odds (benchmark display only, never a model input)
+
+# ---- hypothesis testing (see reports/hypothesis_plan.md; fixed BEFORE any test was run) ----
+HYP_VAL_SEASONS = list(range(2010, 2026))                 # long design: predict each of these from all earlier seasons
+HYP_C_GRID = [0.001, 0.003, 0.01, 0.03, 0.1, 1.0]
+HYP_ELO_GRID = {"K": [3, 5, 7.5, 10, 15, 20, 30, 40], "hfa": [0, 10, 20, 30, 40, 50, 60, 70, 80, 100], "keep": [0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 1.0],
+                "prior": [1300, 1350, 1400, 1440, 1480, 1500]}      # searched by coordinate descent from the reference values (widened before any test; plan 7.6)
+HYP_ELO_PASSES = 5
+HYP_BOOT = 10_000
+HYP_SEED = 42
+HYP_BH_Q = 0.10
+HYP_MARGIN_NONE = 0.001                                   # "No useful effect": interval rules out a gain bigger than this
+HYP_MARGIN_LARGE = 0.005                                  # label "large gain ruled out" (descriptive only)
+HYP_SEASON_SHARE = 0.60                                   # long tests: share of seasons that must improve
+HYP_EWM_HALFLIFE = 6.0                                    # matches
+HYP_SHRINK_K = 3.0
+HYP_REF_SHRINK = 30.0
+HYP_H2H_N, HYP_H2H_SHRINK = 6, 6.0
+HYP_FADE_N = 19
+HYP_BLOCK = 10                                            # a "round" for seasons without gameweek numbers = 10 consecutive matches
+HYP_STREAK_N = 5
+HYP_LEAK_JUMP = 0.02                                      # a gain bigger than this triggers a leakage investigation

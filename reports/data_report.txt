@@ -54,7 +54,7 @@ data cutoff (latest finished match): 2026-12-19
 ====================================================================================================
 4. TEAM NAMES
 ====================================================================================================
-mapping file: data/team_names.csv  (55 aliases -> 46 clubs)
+mapping file: data/team_names.csv  (83 aliases -> 46 clubs)
 unmatched team names after mapping: none
 Unknown names in any source make loading raise UnknownTeamError (tested in tests/test_team_names.py).
 Aliases actually used (source name -> canonical): Man Utd->Man United, Spurs->Tottenham, Coventry City->Coventry, Hull City->Hull, Ipswich Town->Ipswich (FPL teams.csv)
