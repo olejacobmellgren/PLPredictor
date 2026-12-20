@@ -22,7 +22,7 @@ def card(r, preds: pd.DataFrame, is_next: bool) -> None:
     ko = H.to_oslo(r.kickoff_utc)
     has = pd.notna(r.p_home)
     badges = (ui.mode_badge(r.mode) if has else "") + (' <span class="badge next">Next kickoff</span>' if is_next else "") + (' <span class="badge">Underway or awaiting result</span>' if r.phase == "underway" else "")
-    top = f'<div class="row"><span class="teams">{ui.team_html(r.home)} <span class="muted">v</span> {ui.team_html(r.away)}</span><span>{ko:%H:%M} {badges}</span></div>'
+    top = f'<div class="row"><span class="teams">{ui.team_html(r.home)} <span class="muted">v</span> {ui.team_html(r.away)}</span><span><span class="ko">{ko:%H:%M}</span> {badges}</span></div>'
     if has:
         txt, t = ui.top_text(r.p_home, r.p_draw, r.p_away, r.home, r.away)
         pr = max(r.p_home, r.p_draw, r.p_away)
@@ -46,9 +46,10 @@ def card(r, preds: pd.DataFrame, is_next: bool) -> None:
         odds_only = f'<div class="small" style="margin-top:.4rem"><b>Bookmakers</b> ({ui.esc(r.odds_source)}): ' + " · ".join(f"{n} {v}%" for n, v in zip(("Home", "Draw", "Away"), H.round_percentages((r.prob_h, r.prob_d, r.prob_a)))) + "</div>" if pd.notna(r.prob_h) else ""
         body = odds_only + '<div class="muted" style="margin-top:.4rem">No prediction yet for this match. Click <b>Update now</b> in the sidebar; predictions are made for the next round.</div>'
     cls = "card next" if is_next else "card"
-    st.markdown(f'<div class="{cls}">{top}{body}</div>', unsafe_allow_html=True)
-    if st.button("Match details", key=f"open_{r.match_id}", width="content"):
-        ui.open_match(r.match_id)
+    with st.container(key=f"cardbox_{r.match_id}"):                    # the invisible button below covers the whole card (see CSS in ui.py)
+        st.markdown(f'<div class="{cls}">{top}{body}</div>', unsafe_allow_html=True)
+        if st.button("Open match details", key=f"open_{r.match_id}", width="stretch"):
+            ui.open_match(r.match_id)
 
 
 @st.fragment(run_every=C.UPCOMING_REFRESH_S)            # refreshes by itself every minute; only reads the database, never an API

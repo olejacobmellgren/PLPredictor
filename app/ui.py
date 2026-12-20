@@ -16,7 +16,7 @@ from src import config as C
 from src import dash_data as D
 from src import db, history as H, update_job
 
-HOME_C, DRAW_C, AWAY_C = "#2F6FDE", "#6B7280", "#C2610C"          # white text on each has contrast >= 4.5:1
+HOME_C, DRAW_C, AWAY_C = "#0A8A45", "#5B6677", "#6D28D9"          # pitch green / slate / violet (also distinct for colour-blind users); white text on each has contrast >= 4.4:1
 ICON = {"H": "●", "D": "◆", "A": "▲"}                               # shape + text, so colour is never the only cue
 NAME = {"H": "Home win", "D": "Draw", "A": "Away win"}
 OSLO_NOTE = "Times are Europe/Oslo."
@@ -29,24 +29,46 @@ TEAM_COLOURS = {"Arsenal": "#DB0007", "Aston Villa": "#7A003C", "Bournemouth": "
 
 CSS = """
 <style>
+:root{--pitch:#0B3D2E;--green:#0A8A45;--lime:#B6F23C;--gold:#FFC400;--violet:#6D28D9;--line:rgba(128,128,128,.22)}
+.stApp{background:radial-gradient(900px 340px at 12% -80px,rgba(10,138,69,.16),transparent 70%),radial-gradient(700px 300px at 95% -60px,rgba(109,40,217,.10),transparent 70%)}
 .block-container{padding-top:2.2rem;max-width:1100px}
-.card{border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:.85rem 1rem;margin:.35rem 0 .2rem 0;background:rgba(128,128,128,.07)}
-.card.next{border:2px solid #2F6FDE}
+h1{font-weight:850!important;letter-spacing:-.03em!important}
+h1::after{content:"";display:block;width:4.5rem;height:6px;margin-top:.45rem;border-radius:99px;background:linear-gradient(90deg,var(--green),var(--lime))}
+h2,h3{letter-spacing:-.015em!important;font-weight:750!important}
+section[data-testid="stSidebar"]{border-right:3px solid var(--green)}
+section[data-testid="stSidebar"] .stButton button{background:var(--green);color:#fff;border:0;border-radius:999px;font-weight:700;padding:.45rem 1rem;transition:filter .15s,transform .15s}
+section[data-testid="stSidebar"] .stButton button:hover{filter:brightness(1.12);transform:translateY(-1px);color:#fff}
+section[data-testid="stSidebar"] .stButton button:disabled{background:#5B6677;opacity:.7}
+.card{position:relative;border:1px solid var(--line);border-left:6px solid var(--green);border-radius:16px;padding:1rem 1.2rem 1rem 1.1rem;margin:.35rem 0 .2rem 0;
+  background:linear-gradient(135deg,rgba(10,138,69,.09),rgba(128,128,128,.04) 55%);box-shadow:0 1px 2px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.05)}
+.card.next{border-left-color:var(--gold);background:linear-gradient(135deg,rgba(255,196,0,.16),rgba(10,138,69,.06) 60%);box-shadow:0 0 0 1px rgba(255,196,0,.55),0 8px 24px rgba(255,196,0,.18)}
+[class*="st-key-cardbox_"]{position:relative;cursor:pointer;gap:0;margin-bottom:.7rem}
+[class*="st-key-cardbox_"] [data-testid="stElementContainer"]:has(.stButton){position:static;height:0;margin:0;padding:0}
+[class*="st-key-cardbox_"] .stButton{position:absolute;inset:0;z-index:2}
+[class*="st-key-cardbox_"] .stButton button{width:100%;height:100%;opacity:0;cursor:pointer}
+[class*="st-key-cardbox_"] [data-testid="stMarkdown"],[class*="st-key-cardbox_"] [data-testid="stMarkdownContainer"]{margin-bottom:0!important}
+[class*="st-key-cardbox_"] .card{margin:0;transition:border-color .18s,background .18s,box-shadow .18s,transform .18s}
+[class*="st-key-cardbox_"]:hover .card{border-color:var(--green);border-left-color:var(--lime);background:linear-gradient(135deg,rgba(10,138,69,.20),rgba(10,138,69,.06) 60%);box-shadow:0 10px 28px rgba(10,138,69,.30);transform:translateY(-3px)}
+[class*="st-key-cardbox_"]:hover .card.next{border-color:var(--gold);border-left-color:var(--gold);background:linear-gradient(135deg,rgba(255,196,0,.26),rgba(10,138,69,.08) 60%);box-shadow:0 10px 28px rgba(255,196,0,.35)}
+[class*="st-key-cardbox_"]:has(button:focus-visible) .card{outline:3px solid var(--green);outline-offset:2px}
 .row{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
-.teams{font-weight:650;font-size:1.05rem}
-.dot{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;margin-right:.35rem;vertical-align:baseline;border:1px solid rgba(128,128,128,.5)}
-.badge{display:inline-block;font-size:.75rem;padding:.1rem .5rem;border-radius:999px;border:1px solid rgba(128,128,128,.55);white-space:nowrap}
-.badge.lineup{border-color:#2E7D32;color:#2E7D32;font-weight:600}.badge.next{background:#2F6FDE;color:#fff;border-color:#2F6FDE}
-.bar{display:flex;height:1.7rem;border-radius:7px;overflow:hidden;margin:.55rem 0 .3rem 0;font-size:.82rem;font-weight:650;color:#fff}
+.teams{font-weight:750;font-size:1.2rem;letter-spacing:-.01em}
+.ko{display:inline-block;font-weight:800;font-variant-numeric:tabular-nums;font-size:.95rem;color:#fff;background:var(--pitch);border-radius:8px;padding:.1rem .55rem;margin-right:.3rem;letter-spacing:.02em}
+.dot{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;margin-right:.4rem;vertical-align:baseline;border:2px solid rgba(255,255,255,.85);box-shadow:0 0 0 1px rgba(128,128,128,.5)}
+.badge{display:inline-block;font-size:.72rem;font-weight:650;padding:.12rem .6rem;border-radius:999px;border:1px solid rgba(128,128,128,.45);background:rgba(128,128,128,.10);white-space:nowrap}
+.badge.lineup{border-color:var(--green);background:rgba(10,138,69,.14);color:var(--green);font-weight:750}.badge.next{background:var(--gold);color:#241a00;border-color:var(--gold);font-weight:800}
+.bar{display:flex;height:2.1rem;border-radius:999px;overflow:hidden;margin:.7rem 0 .45rem 0;font-size:.88rem;font-weight:800;color:#fff;box-shadow:inset 0 -2px 0 rgba(0,0,0,.12)}
 .bar div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
-.legend{font-size:.85rem;display:flex;gap:.9rem;flex-wrap:wrap}
+.bar div+div{border-left:3px solid rgba(255,255,255,.85)}
+.legend{font-size:.86rem;display:flex;gap:1rem;flex-wrap:wrap}
 .muted{opacity:.72;font-size:.85rem}.small{font-size:.85rem}
-.chip{display:inline-block;min-width:1.5rem;text-align:center;border-radius:5px;padding:0 .3rem;font-weight:700;color:#fff;margin-right:.2rem}
-.W{background:#2E7D32}.D{background:#6B7280}.L{background:#B3261E}
-.cmp{display:grid;grid-template-columns:1fr 2fr 1fr;gap:.2rem .6rem;align-items:center;font-size:.92rem;padding:.25rem 0;border-bottom:1px solid rgba(128,128,128,.2)}
+.chip{display:inline-block;min-width:1.6rem;text-align:center;border-radius:7px;padding:0 .35rem;font-weight:800;color:#fff;margin-right:.2rem}
+.W{background:#1B8A3E}.D{background:#5B6677}.L{background:#C62828}
+.cmp{display:grid;grid-template-columns:1fr 2fr 1fr;gap:.2rem .6rem;align-items:center;font-size:.92rem;padding:.3rem 0;border-bottom:1px solid var(--line)}
 .cmp .l{text-align:right;font-variant-numeric:tabular-nums}.cmp .r{text-align:left;font-variant-numeric:tabular-nums}.cmp .c{text-align:center;opacity:.8;font-size:.82rem}
-.cmp .win{font-weight:700}
-@media(max-width:640px){.block-container{padding:1.2rem .7rem}.teams{font-size:1rem}.cmp{grid-template-columns:1fr 1fr 1fr;font-size:.85rem}}
+.cmp .win{font-weight:800;color:var(--green)}
+@media(max-width:640px){.block-container{padding:1.2rem .7rem}.teams{font-size:1.05rem}.cmp{grid-template-columns:1fr 1fr 1fr;font-size:.85rem}}
+@media(prefers-reduced-motion:reduce){[class*="st-key-cardbox_"] .card{transition:none}[class*="st-key-cardbox_"]:hover .card{transform:none}}
 </style>
 """
 
@@ -102,6 +124,12 @@ def fmt_change(ch: dict | None) -> str | None:
         return None                                                    # nothing changed: say nothing
     arrow = lambda v: "▲" if v > 0 else "▼" if v < 0 else "–"
     return f"Since the early prediction: Home {arrow(ch['home'])}{ch['home']:+d} · Draw {arrow(ch['draw'])}{ch['draw']:+d} · Away {arrow(ch['away'])}{ch['away']:+d} percentage points"
+
+
+def match_href(match_id: str) -> str:
+    """Link target of a clickable match card (the details page reads ?match=)."""
+    from urllib.parse import quote
+    return "Match_details?match=" + quote(str(match_id), safe="")
 
 
 def open_match(match_id: str) -> None:
