@@ -50,9 +50,10 @@ def current_predictions(matches: pd.DataFrame, preds: pd.DataFrame, now=None) ->
 
 
 def odds_latest(path=None) -> pd.DataFrame:
-    """Latest bookmaker odds snapshot per match (benchmark display only). Empty if none has been fetched."""
+    """Latest odds snapshot per match (display only). Hand-entered Norsk Tipping odds win over the market average whenever they exist. Empty if none."""
     with db.session(path) as con:
-        o = db.read(con, "SELECT o.* FROM odds o JOIN matches m USING(match_id) WHERE m.kickoff_utc IS NULL OR o.fetched_utc < m.kickoff_utc ORDER BY o.match_id, o.fetched_utc, o.id")
+        o = db.read(con, "SELECT o.* FROM odds o JOIN matches m USING(match_id) WHERE m.kickoff_utc IS NULL OR o.fetched_utc < m.kickoff_utc "
+                         "ORDER BY o.match_id, (o.source = 'Norsk Tipping'), o.fetched_utc, o.id")
     return o.groupby("match_id", as_index=False).tail(1).reset_index(drop=True) if len(o) else o
 
 
@@ -70,9 +71,9 @@ def upcoming(matches: pd.DataFrame, preds: pd.DataFrame, now=None, odds: pd.Data
     off = current_predictions(matches, preds)[["match_id", "mode", "p_home", "p_draw", "p_away", "created_utc", "main_reasons", "key_absences", "lineup_confidence", "model_version"]]
     d = m.merge(off, on="match_id", how="left").sort_values(["kickoff_utc", "match_id"]).reset_index(drop=True)
     if odds is not None and len(odds):
-        d = d.merge(odds[["match_id", "source", "prob_h", "prob_d", "prob_a", "fetched_utc"]].rename(columns={"source": "odds_source", "fetched_utc": "odds_fetched"}), on="match_id", how="left")
+        d = d.merge(odds[["match_id", "source", "odds_h", "odds_d", "odds_a", "prob_h", "prob_d", "prob_a", "fetched_utc"]].rename(columns={"source": "odds_source", "fetched_utc": "odds_fetched"}), on="match_id", how="left")
     else:
-        d = d.assign(odds_source=None, prob_h=np.nan, prob_d=np.nan, prob_a=np.nan, odds_fetched=None)
+        d = d.assign(odds_source=None, odds_h=np.nan, odds_d=np.nan, odds_a=np.nan, prob_h=np.nan, prob_d=np.nan, prob_a=np.nan, odds_fetched=None)
     return d
 
 

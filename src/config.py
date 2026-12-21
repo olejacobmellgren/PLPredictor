@@ -138,3 +138,6 @@ HYP_FADE_N = 19
 HYP_BLOCK = 10                                            # a "round" for seasons without gameweek numbers = 10 consecutive matches
 HYP_STREAK_N = 5
 HYP_LEAK_JUMP = 0.02                                      # a gain bigger than this triggers a leakage investigation
+
+# Value-bet display (src/value.py): flag an outcome when model probability x odds - 1 is at least this (0.05 = 5% expected profit per NOK)
+VALUE_MIN_EDGE = 0.05

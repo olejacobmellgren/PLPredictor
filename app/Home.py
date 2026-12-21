@@ -12,6 +12,7 @@ import ui
 from src import config as C
 from src import dash_data as D
 from src import history as H
+from src import value as V
 
 ui.setup("Upcoming")
 st.title("Upcoming matches")
@@ -37,6 +38,14 @@ def card(r, preds: pd.DataFrame, is_next: bool) -> None:
             body += (f'<div class="small" style="margin-top:.45rem" title="Odds from football-data.co.uk, bookmaker margin removed. Shown only for comparison; the model never uses odds.">'
                      f'<b>Bookmakers</b> ({ui.esc(r.odds_source)}): Home {c["book"][0]}% · Draw {c["book"][1]}% · Away {c["book"][2]}%<br>'
                      f'<b>Model vs bookmakers</b> (percentage points, model is…): Home {sg(c["diff"][0])} · Draw {sg(c["diff"][1])} · Away {sg(c["diff"][2])}</div>')
+        if pd.notna(r.odds_h):
+            ed = V.edges((r.p_home, r.p_draw, r.p_away), (r.odds_h, r.odds_d, r.odds_a))
+            hit = V.flagged((r.p_home, r.p_draw, r.p_away), (r.odds_h, r.odds_d, r.odds_a))
+            nm = {"H": "Home", "D": "Draw", "A": "Away"}
+            line = " · ".join(f'{n} {r.odds_h if k == "H" else r.odds_d if k == "D" else r.odds_a:.2f} ({e * 100:+.0f}%)' for (k, n), e in zip(nm.items(), ed))
+            flag = f' <span class="badge">Possible value: {", ".join(nm[k] for k in hit)}</span>' if hit else ""
+            body += (f'<div class="small" style="margin-top:.3rem" title="Edge = model probability x odds - 1. An estimate only; see the Value page.">'
+                     f'<b>Odds</b> ({ui.esc(r.odds_source)}) and edge: {line}{flag}</div>')
         reasons, absences = D.clean(r.main_reasons), D.clean(r.key_absences)
         if reasons:
             body += f'<div class="small muted" style="margin-top:.3rem">Why: {ui.esc(reasons)}</div>'

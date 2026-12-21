@@ -44,7 +44,8 @@ A local Streamlit app (Plotly charts, SQLite storage). It reuses the existing pr
 .venv/bin/python -m src.import_history   # build/refresh data/predictions.db (safe to run any number of times)
 .venv/bin/streamlit run app/Home.py      # open http://localhost:8501
 ```
-Pages: **Upcoming** (home), **Match details**, **Results**, **Model performance**, **Teams**, **Table** (with an optional 10,000-run season simulation).
+Pages: **Upcoming** (home), **Match details**, **Results**, **Model performance**, **Teams**, **Table** (with an optional 10,000-run season simulation), **Bets**, **Value**.
+- **Value** (`src/value.py`): edge = model probability x odds - 1, flagged at 5% (`VALUE_MIN_EDGE`). Uses the football-data market average by default; Norsk Tipping odds typed in on the page replace it per match (stored as `Norsk Tipping` snapshots in the `odds` table). Display only, never a model input.
 
 - **Database (`data/predictions.db`, git-ignored):** matches, predictions, lineups. Predictions are append-only (the database refuses edits and deletes); every update is a new row. A prediction counts as `live` only if it was created before kickoff. The official prediction for a match is the last live one before kickoff. Earlier ones are kept to show how it changed.
 - **Live vs backtest:** old matches are filled with walk-forward backtests (a model trained only on earlier seasons), labelled `backtest`. Pages make you pick one; the two are never added together. "Too early to judge" shows below 50 live matches.

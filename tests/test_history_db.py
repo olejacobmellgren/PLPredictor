@@ -278,3 +278,22 @@ def test_odds_are_attached_only_to_open_fixtures_and_compared_in_whole_points(co
     r = u.iloc[0]
     c = D.vs_bookmakers((r.p_home, r.p_draw, r.p_away), (r.prob_h, r.prob_d, r.prob_a))
     assert c["model"] == [60, 25, 15] and c["book"] == [50, 30, 20] and c["diff"] == [10, -5, -5]
+
+
+def test_value_edges_and_norsk_tipping_odds_override_market(con):
+    from src import dash_data as D, odds_fixtures as O, value as V
+    assert np.allclose(V.edges((0.5, 0.3, 0.2), (2.2, 3.0, 5.5)), [0.1, -0.1, 0.1]) and V.flagged((0.5, 0.3, 0.2), (2.2, 3.0, 5.5), 0.05) == ["H", "A"]
+    db.sync_matches(con, pd.DataFrame([match_row("2026|A|B", ko="2099-01-01T15:00:00Z")]), "2026-12-19T00:00:00Z")
+    o = pd.DataFrame([dict(home="A", away="B", date=pd.Timestamp("2099-01-01"), source="Market average", odds_h=2.0, odds_d=3.5, odds_a=4.0, prob_h=.5, prob_d=.3, prob_a=.2)])
+    O.store(con, o, "2026-12-19T10:00:00Z")
+    for bad in ((1.0, 3, 4), (2, None, 4), (2, 3, float("nan"))):
+        with pytest.raises(V.OddsRejected):
+            V.add_manual_odds(con, "2026|A|B", *bad, now="2026-12-19T11:00:00Z")
+    with pytest.raises(V.OddsRejected):
+        V.add_manual_odds(con, "2026|X|Y", 2, 3, 4)
+    V.add_manual_odds(con, "2026|A|B", 1.9, 3.4, 4.2, now="2026-12-19T11:00:00Z")
+    O.store(con, o, "2026-12-19T12:00:00Z")                                                       # a NEWER market snapshot must not replace the typed odds
+    con.commit()
+    path = con.execute("PRAGMA database_list").fetchone()[2]
+    got = D.odds_latest(path)
+    assert len(got) == 1 and got.source.iloc[0] == "Norsk Tipping" and got.odds_h.iloc[0] == 1.9
