@@ -11,7 +11,9 @@ import plotly.graph_objects as go
 import streamlit as st
 import ui
 
+from src import challenger as CH
 from src import config as C
+from src import db
 from src import history as H
 from src import perf as P
 
@@ -112,6 +114,25 @@ if src == "live":
         st.caption("Only matches that have both. In the earlier test, lineup information did not improve the probabilities, so small differences here are expected to be noise.")
 else:
     st.caption("Backtests have no lineup versions, so this comparison only exists for live predictions.")
+
+# ------------------------------------------------------------------ challenger
+st.subheader("Deployed model vs challenger")
+with db.session() as _con:
+    h2h = CH.head_to_head(_con)
+st.caption("A second model (earlier seasons plus this one, older matches counting less) predicts the same matches as the deployed model. Both are judged only on finished matches "
+           "that each predicted before kickoff, using the last prediction before kickoff. The challenger's settings were frozen on 21 Dec 2026, so only matches predicted after that count.")
+if h2h["n"] == 0:
+    st.info("No finished match has a prediction from both models yet. The challenger runs with **Update now** and is judged once its matches have been played.")
+else:
+    st.dataframe(pd.DataFrame({"Model": ["Deployed", "Challenger"], "Matches (n)": [h2h["n"]] * 2, "Hit rate": [ui.pct(h2h["deployed_hit"], 1), ui.pct(h2h["challenger_hit"], 1)],
+                               "Log loss (lower is better)": [f"{h2h['deployed_ll']:.3f}", f"{h2h['challenger_ll']:.3f}"]}), hide_index=True, width="stretch")
+    lead = "challenger" if h2h["diff"] > 0 else "deployed model"
+    st.caption(f"Log loss difference (deployed minus challenger, positive = challenger better): {h2h['diff']:+.4f}, 95% range {h2h['lo']:+.4f} to {h2h['hi']:+.4f} (bootstrap over matches). "
+               f"Currently ahead: {lead}.")
+    if h2h["n"] < C.MIN_LIVE_MATCHES:
+        st.warning(f"**Too early to judge.** Only {h2h['n']} matches (the minimum is {C.MIN_LIVE_MATCHES}). Treat a winner as real only when the 95% range excludes zero.")
+    elif h2h["lo"] <= 0 <= h2h["hi"]:
+        st.caption("The 95% range includes zero: no evidence yet that either model is better.")
 
 # ------------------------------------------------------------------ by team
 st.subheader("By team")

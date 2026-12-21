@@ -19,7 +19,7 @@ st.title("Upcoming matches")
 st.caption("Chances of a home win, a draw and an away win. A prediction is a probability, not a promise: even a 70% favourite fails to win about 3 times in 10.")
 
 
-def card(r, preds: pd.DataFrame, is_next: bool) -> None:
+def card(r, preds: pd.DataFrame, is_next: bool, chal: dict) -> None:
     ko = H.to_oslo(r.kickoff_utc)
     has = pd.notna(r.p_home)
     badges = (ui.mode_badge(r.mode) if has else "") + (' <span class="badge next">Next kickoff</span>' if is_next else "") + (' <span class="badge">Underway or awaiting result</span>' if r.phase == "underway" else "")
@@ -38,6 +38,10 @@ def card(r, preds: pd.DataFrame, is_next: bool) -> None:
             body += (f'<div class="small" style="margin-top:.45rem" title="Odds from football-data.co.uk, bookmaker margin removed. Shown only for comparison; the model never uses odds.">'
                      f'<b>Bookmakers</b> ({ui.esc(r.odds_source)}): Home {c["book"][0]}% · Draw {c["book"][1]}% · Away {c["book"][2]}%<br>'
                      f'<b>Model vs bookmakers</b> (percentage points, model is…): Home {sg(c["diff"][0])} · Draw {sg(c["diff"][1])} · Away {sg(c["diff"][2])}</div>')
+        if r.match_id in chal:
+            cp = H.round_percentages(chal[r.match_id])
+            body += (f'<div class="small" style="margin-top:.3rem" title="A second, experimental model run side by side with the deployed one. See Model performance.">'
+                     f'<b>Challenger model</b>: Home {cp[0]}% · Draw {cp[1]}% · Away {cp[2]}%</div>')
         if pd.notna(r.odds_h):
             ed = V.edges((r.p_home, r.p_draw, r.p_away), (r.odds_h, r.odds_d, r.odds_a))
             hit = V.flagged((r.p_home, r.p_draw, r.p_away), (r.odds_h, r.odds_d, r.odds_a))
@@ -69,6 +73,7 @@ def board() -> None:
         ui.empty_state("No database yet. Run `python -m src.import_history`, then reload.")
         return
     up = D.upcoming(matches, preds, odds=D.odds_latest())
+    chal = D.challenger_latest()
     if up.empty:
         ui.empty_state("No upcoming matches in the database. Click **Update now** in the sidebar.")
         return
@@ -98,7 +103,7 @@ def board() -> None:
     for day, g in d.groupby("oslo_date", sort=True):
         st.subheader(pd.Timestamp(day).strftime("%A %d %B"))
         for r in g.itertuples():
-            card(r, preds, r.match_id == next_id)
+            card(r, preds, r.match_id == next_id, chal)
 
 
 board()

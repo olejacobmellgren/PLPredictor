@@ -297,3 +297,39 @@ def test_value_edges_and_norsk_tipping_odds_override_market(con):
     path = con.execute("PRAGMA database_list").fetchone()[2]
     got = D.odds_latest(path)
     assert len(got) == 1 and got.source.iloc[0] == "Norsk Tipping" and got.odds_h.iloc[0] == 1.9
+
+
+def test_challenger_is_separate_append_only_and_compared_on_shared_matches(con):
+    from src import challenger as CH
+    rng = np.random.default_rng(1)
+    teams = list("ABCDEF")
+    rows, k = [], 0
+    for d in range(30):                                                       # 30 finished matchdays so the model has something to fit
+        for h, a in (("A", "B"), ("C", "D"), ("E", "F")) if d % 2 else (("B", "A"), ("D", "C"), ("F", "E")):
+            hg, ag = int(rng.poisson(1.5)), int(rng.poisson(1.1)); k += 1
+            rows.append(match_row(f"2026|{h}|{a}|{k}".replace("|" + str(k), ""), ko=f"2026-0{1 + d // 10}-{1 + d % 10:02d}T15:00:00Z", fin=True, hg=hg, ag=ag, res="H" if hg > ag else "D" if hg == ag else "A", gw=d + 1))
+    ms = pd.DataFrame(rows).drop_duplicates("match_id")
+    nxt = pd.DataFrame([match_row("2026|A|C", ko="2099-01-01T15:00:00Z", gw=99), match_row("2026|B|D", ko="2099-01-01T15:00:00Z", gw=99)])
+    db.sync_matches(con, pd.concat([ms, nxt]), "2026-06-01T00:00:00Z")
+    out = CH.run(con, now="2026-12-20T12:00:00Z")
+    assert out["stored"] == 2 and CH.run(con, now="2026-12-20T12:00:00Z")["stored"] == 0       # idempotent
+    p = CH.official(con); assert len(p) == 2 and np.allclose(p[["p_home", "p_draw", "p_away"]].sum(1), 1)
+    with pytest.raises(sqlite3.DatabaseError):
+        con.execute("UPDATE challenger_predictions SET p_home=0.9")
+    with pytest.raises(sqlite3.DatabaseError):
+        con.execute("DELETE FROM challenger_predictions")
+    with pytest.raises(sqlite3.IntegrityError):                                                # a prediction made at/after kickoff is refused
+        con.execute("INSERT INTO challenger_predictions(match_id,created_utc,kickoff_utc,p_home,p_draw,p_away,model_version) VALUES ('2026|A|C','2099-01-02T00:00:00Z','2099-01-01T15:00:00Z',.4,.3,.3,'x')")
+    assert len(db.read(con, "SELECT * FROM predictions")) == 0                                  # the deployed model's table is untouched
+    assert CH.head_to_head(con) == {"n": 0}
+
+
+def test_head_to_head_uses_only_matches_both_models_predicted_before_kickoff(con):
+    from src import challenger as CH
+    db.sync_matches(con, pd.DataFrame([match_row("2026|A|B", ko="2026-12-20T15:00:00Z", fin=True, hg=2, ag=0, res="H"),
+                                       match_row("2026|C|D", ko="2026-12-20T15:00:00Z", fin=True, hg=0, ag=1, res="A")]), "2026-12-21T00:00:00Z")
+    add(con, "2026|A|B", probs=(0.6, 0.25, 0.15)); add(con, "2026|C|D", probs=(0.5, 0.3, 0.2))                       # deployed has both
+    ins = "INSERT INTO challenger_predictions(match_id,created_utc,kickoff_utc,p_home,p_draw,p_away,model_version) VALUES (?,?,?,?,?,?,'t')"
+    con.execute(ins, ("2026|A|B", "2026-12-20T11:00:00Z", "2026-12-20T15:00:00Z", 0.8, 0.1, 0.1))                    # challenger has only A-B
+    n = CH.head_to_head(con)
+    assert n["n"] == 1 and abs(n["deployed_ll"] - (-np.log(0.6))) < 1e-9 and abs(n["challenger_ll"] - (-np.log(0.8))) < 1e-9 and n["diff"] > 0

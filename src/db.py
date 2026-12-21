@@ -1,6 +1,7 @@
 """SQLite store for matches, predictions, lineups and results.
 
 BETS are the user's own private records (typed in by hand, never fetched, never used by the model); they can be edited and deleted. A bet is a ticket (stake) with one or more legs (single = 1 leg, combo = 2+).
+CHALLENGER_PREDICTIONS (a second, experimental model run side by side with the deployed one) follow the same rules but live in their own table, so they can never change the official predictions.
 PREDICTIONS ARE APPEND-ONLY: triggers abort any UPDATE or DELETE. A prediction may only be labelled `live` if it was created strictly
 before its kickoff (CHECK constraint). All timestamps are UTC strings 'YYYY-MM-DDTHH:MM:SSZ' so text comparison is time comparison."""
 from __future__ import annotations
@@ -52,6 +53,12 @@ CREATE TABLE IF NOT EXISTS bet_legs (
     UNIQUE (bet_id, match_id));
 CREATE INDEX IF NOT EXISTS ix_legs_bet ON bet_legs(bet_id);
 CREATE INDEX IF NOT EXISTS ix_legs_match ON bet_legs(match_id);
+CREATE TABLE IF NOT EXISTS challenger_predictions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT, match_id TEXT NOT NULL REFERENCES matches(match_id), created_utc TEXT NOT NULL, kickoff_utc TEXT NOT NULL,
+    p_home REAL NOT NULL, p_draw REAL NOT NULL, p_away REAL NOT NULL, model_version TEXT NOT NULL,
+    CHECK (abs(p_home + p_draw + p_away - 1.0) < 1e-6), CHECK (created_utc < kickoff_utc), UNIQUE (match_id, created_utc, model_version));
+CREATE TRIGGER IF NOT EXISTS challenger_no_update BEFORE UPDATE ON challenger_predictions BEGIN SELECT RAISE(ABORT, 'challenger predictions are append-only'); END;
+CREATE TRIGGER IF NOT EXISTS challenger_no_delete BEFORE DELETE ON challenger_predictions BEGIN SELECT RAISE(ABORT, 'challenger predictions are append-only'); END;
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_utc TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS ix_pred_match ON predictions(match_id, created_utc);
 """

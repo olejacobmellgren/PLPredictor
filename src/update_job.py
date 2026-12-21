@@ -19,7 +19,8 @@ from . import config as C
 STATUS = C.UPDATE_LOCK.parent / "update_status.json"
 STEPS = [("Downloading results and odds", ["-m", "src.update_data"]), ("Rebuilding data tables", ["-m", "src.data_report"]), ("Building features", ["-m", "src.features"]),
          ("Saving results to the database", ["-m", "src.import_history", "--sync-only"]), ("Fetching bookmaker odds (optional)", ["-m", "src.odds_fixtures"], True),
-         ("Predicting upcoming matches (and checking lineups)", ["-m", "src.predict", "--next-round"])]
+         ("Predicting upcoming matches (and checking lineups)", ["-m", "src.predict", "--next-round"]),
+         ("Running the challenger model (optional)", ["-m", "src.challenger"], True)]
 LOCK_MAX_AGE_S = 20 * 60
 
 
@@ -85,7 +86,7 @@ def run() -> int:
             _write(step=i, message=msg)
             r = subprocess.run([sys.executable, *args], cwd=C.ROOT, capture_output=True, text=True)
             if r.returncode != 0 and opt and opt[0]:                         # optional step: note it and carry on
-                warn = f"'{msg}' failed; odds comparison may be missing or old."
+                warn = f"'{msg}' failed; that part may be missing or old."
                 continue
             if r.returncode != 0:
                 tail = (r.stderr or r.stdout).strip().splitlines()[-1:] or ["no details"]

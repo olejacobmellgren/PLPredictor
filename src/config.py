@@ -141,3 +141,10 @@ HYP_LEAK_JUMP = 0.02                                      # a gain bigger than t
 
 # Value-bet display (src/value.py): flag an outcome when model probability x odds - 1 is at least this (0.05 = 5% expected profit per NOK)
 VALUE_MIN_EDGE = 0.05
+
+# Challenger model (src/challenger.py): FROZEN on 2026-12-21 before any challenger prediction was made. Chosen on 2026/27 matches up to that date,
+# so its walk-forward score is optimistic; only live predictions made from now on count as evidence. Do not change these without starting a new version.
+CHALLENGER_VERSION = "blend-v1"
+CHALLENGER_LOOKBACK_SEASONS = 4
+CHALLENGER_HALF_LIFE_DAYS = 365
+CHALLENGER_PENALTY = 0.03

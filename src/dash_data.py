@@ -57,6 +57,14 @@ def odds_latest(path=None) -> pd.DataFrame:
     return o.groupby("match_id", as_index=False).tail(1).reset_index(drop=True) if len(o) else o
 
 
+def challenger_latest(path=None) -> dict:
+    """match_id -> (p_home, p_draw, p_away) of the challenger's official (last before kickoff) prediction. Display only. Empty if it has not run."""
+    from . import challenger
+    with db.session(path) as con:
+        c = challenger.official(con)
+    return {r.match_id: (r.p_home, r.p_draw, r.p_away) for r in c.itertuples()} if len(c) else {}
+
+
 def vs_bookmakers(p_model, p_book) -> dict:
     """Whole-number percentages (each set adds to 100) and the model-minus-bookmaker gap in percentage points, computed from those whole numbers."""
     m, b = H.round_percentages(p_model), H.round_percentages(p_book)
