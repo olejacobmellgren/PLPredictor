@@ -69,7 +69,7 @@ def add_form() -> None:
             st.caption("  ·  ".join(bits))
         legs.append({"match_id": mid, "outcome": pick, "odds": float(odds)})
     c3, c4 = st.columns(2)
-    stake = c3.number_input("Stake (NOK)", min_value=1.0, value=100.0, step=10.0, format="%.2f", key=f"bet_stake_{n}")
+    stake = c3.number_input("Stake (NOK)", min_value=1.0, value=10.0, step=10.0, format="%.2f", key=f"bet_stake_{n}")
     if legs:
         comb = math.prod(l["odds"] for l in legs)
         c4.metric("Combo odds" if len(legs) > 1 else "Odds", f"{comb:.2f}", f"Pays {nok(stake * comb)} if it wins", delta_color="off", delta_arrow="off")
